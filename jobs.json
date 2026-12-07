@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-06 16:20 IST",
- "today": "2026-12-06",
- "total": 342,
+ "updated": "2026-12-07 17:32 IST",
+ "today": "2026-12-07",
+ "total": 347,
  "status": [
   {
    "source": "Anaplan",
@@ -12,19 +12,19 @@
   {
    "source": "linkedin",
    "ok": true,
-   "count": 350,
+   "count": 335,
    "error": ""
   },
   {
    "source": "indeed",
    "ok": true,
-   "count": 295,
+   "count": 300,
    "error": ""
   },
   {
    "source": "naukri",
    "ok": true,
-   "count": 435,
+   "count": 434,
    "error": ""
   },
   {
@@ -55,7 +55,7 @@
    "exp": "",
    "remote": false,
    "first_seen": "2026-11-27",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "score": 80,
    "new": false
   },
@@ -73,7 +73,7 @@
    "exp": "",
    "remote": false,
    "first_seen": "2026-11-27",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "score": 80,
    "new": false
   },
@@ -91,7 +91,7 @@
    "exp": "",
    "remote": false,
    "first_seen": "2026-11-27",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "score": 80,
    "new": false
   },
@@ -109,7 +109,7 @@
    "exp": "",
    "remote": false,
    "first_seen": "2026-11-27",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "score": 80,
    "new": false
   },
@@ -127,7 +127,7 @@
    "exp": "2-5 yrs",
    "remote": false,
    "first_seen": "2026-11-27",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "score": 80,
    "new": false
   },
@@ -145,44 +145,8 @@
    "exp": "5-10 yrs",
    "remote": false,
    "first_seen": "2026-11-27",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "score": 80,
-   "new": false
-  },
-  {
-   "id": "fef126104436",
-   "title": "Oracle SCM Cloud Functional Consultant (Mfg, Costing, Pricing, Supply Chain planning)",
-   "company": "Oracle",
-   "location": "Bengaluru, Karnataka, India",
-   "url": "https://www.linkedin.com/jobs/view/4495741729",
-   "source": "linkedin",
-   "sources": [
-    "linkedin"
-   ],
-   "posted": "2026-12-04",
-   "exp": "",
-   "remote": false,
-   "first_seen": "2026-12-06",
-   "last_seen": "2026-12-06",
-   "score": 70,
-   "new": true
-  },
-  {
-   "id": "d9a2d7430a1f",
-   "title": "o9 Consultant",
-   "company": "GeekSoft Consulting",
-   "location": "Bengaluru, Karnataka, India",
-   "url": "https://www.linkedin.com/jobs/view/4495942286",
-   "source": "linkedin",
-   "sources": [
-    "linkedin"
-   ],
-   "posted": "2026-11-29",
-   "exp": "",
-   "remote": false,
-   "first_seen": "2026-11-30",
-   "last_seen": "2026-12-03",
-   "score": 73,
    "new": false
   },
   {
@@ -199,7 +163,7 @@
    "exp": "",
    "remote": false,
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "score": 73,
    "new": false
   },
@@ -219,78 +183,6 @@
    "first_seen": "2026-11-21",
    "last_seen": "2026-12-03",
    "score": 72,
-   "new": false
-  },
-  {
-   "id": "0a4371235b3e",
-   "title": "Associate - Planning",
-   "company": "Myntra",
-   "location": "Bengaluru, Karnataka, India",
-   "url": "https://www.linkedin.com/jobs/view/4490391475",
-   "source": "linkedin",
-   "sources": [
-    "linkedin"
-   ],
-   "posted": "2026-12-03",
-   "exp": "",
-   "remote": false,
-   "first_seen": "2026-11-21",
-   "last_seen": "2026-12-06",
-   "score": 70,
-   "new": false
-  },
-  {
-   "id": "b85b0ad40f38",
-   "title": "Associate Planner PIM",
-   "company": "Target in India",
-   "location": "Bengaluru East, Karnataka, India",
-   "url": "https://www.linkedin.com/jobs/view/4495248868",
-   "source": "linkedin",
-   "sources": [
-    "linkedin"
-   ],
-   "posted": "2026-12-03",
-   "exp": "",
-   "remote": false,
-   "first_seen": "2026-11-26",
-   "last_seen": "2026-12-06",
-   "score": 70,
-   "new": false
-  },
-  {
-   "id": "0c7890a4e7f0",
-   "title": "Senior SCM Functional consultant (Supply Chain Planning)",
-   "company": "Oracle",
-   "location": "Bengaluru, Karnataka, India",
-   "url": "https://www.linkedin.com/jobs/view/4495705900",
-   "source": "linkedin",
-   "sources": [
-    "linkedin"
-   ],
-   "posted": "2026-12-03",
-   "exp": "",
-   "remote": false,
-   "first_seen": "2026-12-04",
-   "last_seen": "2026-12-06",
-   "score": 70,
-   "new": false
-  },
-  {
-   "id": "6c56e4a7c358",
-   "title": "Supply Chain Plan&Analyt Assoc Manager",
-   "company": "Accenture in India",
-   "location": "Bengaluru, Karnataka, India",
-   "url": "https://www.linkedin.com/jobs/view/4497893956",
-   "source": "linkedin",
-   "sources": [
-    "linkedin"
-   ],
-   "posted": "2026-12-03",
-   "exp": "",
-   "remote": false,
-   "first_seen": "2026-12-05",
-   "last_seen": "2026-12-05",
-   "score": 70,
    "new": false
   },
   {
@@ -325,16 +217,16 @@
    "exp": "",
    "remote": false,
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "score": 70,
    "new": false
   },
   {
-   "id": "1762d7805660",
-   "title": "Supply Chain Plan&Analyt Senior Analyst",
-   "company": "Accenture in India",
+   "id": "fef126104436",
+   "title": "Oracle SCM Cloud Functional Consultant (Mfg, Costing, Pricing, Supply Chain planning)",
+   "company": "Oracle",
    "location": "Bengaluru, Karnataka, India",
-   "url": "https://www.linkedin.com/jobs/view/4498288351",
+   "url": "https://www.linkedin.com/jobs/view/4495741729",
    "source": "linkedin",
    "sources": [
     "linkedin"
@@ -342,7 +234,7 @@
    "posted": "2026-12-04",
    "exp": "",
    "remote": false,
-   "first_seen": "2026-11-27",
+   "first_seen": "2026-12-06",
    "last_seen": "2026-12-06",
    "score": 70,
    "new": false
@@ -359,6 +251,24 @@
    ],
    "posted": "2026-12-04",
    "exp": "5-8 yrs",
+   "remote": false,
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-12-07",
+   "score": 70,
+   "new": false
+  },
+  {
+   "id": "1762d7805660",
+   "title": "Supply Chain Plan&Analyt Senior Analyst",
+   "company": "Accenture in India",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://www.linkedin.com/jobs/view/4498288351",
+   "source": "linkedin",
+   "sources": [
+    "linkedin"
+   ],
+   "posted": "2026-12-04",
+   "exp": "",
    "remote": false,
    "first_seen": "2026-11-27",
    "last_seen": "2026-12-06",
@@ -451,7 +361,7 @@
    "exp": "",
    "remote": false,
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "score": 68,
    "new": false
   },
@@ -487,44 +397,61 @@
    "exp": "",
    "remote": false,
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "score": 68,
    "new": false
   },
   {
-   "id": "a05b79a4037a",
-   "title": "SAP SAC Planning Consultant",
-   "company": "Capgemini",
-   "location": "Bengaluru, Hyderabad, Pune, India",
-   "url": "https://www.naukri.com/job-listings-sap-sac-planning-consultant-capgemini-hyderabad-pune-bengaluru-5-to-10-years-240926020207",
+   "id": "d9a2d7430a1f",
+   "title": "o9 Consultant",
+   "company": "GeekSoft Consulting",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://www.linkedin.com/jobs/view/4495942286",
+   "source": "linkedin",
+   "sources": [
+    "linkedin"
+   ],
+   "posted": "2026-11-29",
+   "exp": "",
+   "remote": false,
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-12-03",
+   "score": 68,
+   "new": false
+  },
+  {
+   "id": "eaa8431dd1a3",
+   "title": "Network Planning Manager",
+   "company": "Indofast Energy",
+   "location": "Bengaluru, India",
+   "url": "https://www.naukri.com/job-listings-network-planning-manager-indofast-energy-bengaluru-3-to-8-years-071226022595",
    "source": "naukri",
    "sources": [
     "naukri"
    ],
-   "posted": "2026-12-05",
-   "exp": "5-10 yrs",
+   "posted": "2026-12-07",
+   "exp": "3-8 yrs",
    "remote": false,
-   "first_seen": "2026-12-06",
-   "last_seen": "2026-12-06",
+   "first_seen": "2026-12-07",
+   "last_seen": "2026-12-07",
    "score": 63,
    "new": true
   },
   {
-   "id": "7a7935682094",
-   "title": "Supply Chain Technical Analyst",
-   "company": "Intel",
-   "location": "Bengaluru, Karnataka, India",
-   "url": "https://www.linkedin.com/jobs/view/4497778439",
-   "source": "linkedin",
+   "id": "706da174ac5a",
+   "title": "Oracle Cloud Inventory Consultant",
+   "company": "Buxton Consulting",
+   "location": "Bengaluru, Hyderabad, Chennai, India",
+   "url": "https://www.naukri.com/job-listings-oracle-cloud-inventory-consultant-buxton-consulting-hyderabad-chennai-bengaluru-4-to-9-years-071226022921",
+   "source": "naukri",
    "sources": [
-    "linkedin",
-    "indeed"
+    "naukri"
    ],
-   "posted": "2026-12-06",
-   "exp": "",
+   "posted": "2026-12-07",
+   "exp": "4-9 yrs",
    "remote": false,
-   "first_seen": "2026-12-06",
-   "last_seen": "2026-12-06",
+   "first_seen": "2026-12-07",
+   "last_seen": "2026-12-07",
    "score": 63,
    "new": true
   },
@@ -542,7 +469,7 @@
    "exp": "4-7 yrs",
    "remote": false,
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "score": 65,
    "new": false
   },
@@ -560,7 +487,7 @@
    "exp": "",
    "remote": false,
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "score": 65,
    "new": false
   },
@@ -578,7 +505,7 @@
    "exp": "",
    "remote": false,
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "score": 65,
    "new": false
   },
@@ -614,7 +541,7 @@
    "exp": "",
    "remote": false,
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "score": 65,
    "new": false
   },
@@ -668,7 +595,7 @@
    "exp": "",
    "remote": false,
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "score": 65,
    "new": false
   },
@@ -686,7 +613,7 @@
    "exp": "",
    "remote": false,
    "first_seen": "2026-11-22",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "score": 65,
    "new": false
   },
@@ -704,43 +631,98 @@
    "exp": "",
    "remote": false,
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "score": 65,
    "new": false
   },
   {
-   "id": "263644d5d844",
-   "title": "AMS Cloud EPM Planning Consultant",
-   "company": "Peloton Consulting Group",
+   "id": "0a4371235b3e",
+   "title": "Associate - Planning",
+   "company": "Myntra",
    "location": "Bengaluru, Karnataka, India",
-   "url": "https://www.linkedin.com/jobs/view/4474553030",
+   "url": "https://www.linkedin.com/jobs/view/4490391475",
    "source": "linkedin",
    "sources": [
     "linkedin"
    ],
-   "posted": "2026-12-05",
+   "posted": "2026-12-03",
    "exp": "",
    "remote": false,
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-06",
-   "score": 63,
+   "last_seen": "2026-12-07",
+   "score": 65,
    "new": false
   },
   {
-   "id": "6e2a26d6348a",
-   "title": "Oracle Cloud Planning Consultant",
-   "company": "Infosys",
+   "id": "b85b0ad40f38",
+   "title": "Associate Planner PIM",
+   "company": "Target in India",
    "location": "Bengaluru East, Karnataka, India",
-   "url": "https://www.linkedin.com/jobs/view/4472550835",
+   "url": "https://www.linkedin.com/jobs/view/4495248868",
    "source": "linkedin",
    "sources": [
     "linkedin"
    ],
-   "posted": "2026-12-05",
+   "posted": "2026-12-03",
    "exp": "",
    "remote": false,
-   "first_seen": "2026-11-21",
-   "last_seen": "2026-12-06",
+   "first_seen": "2026-11-26",
+   "last_seen": "2026-12-07",
+   "score": 65,
+   "new": false
+  },
+  {
+   "id": "0c7890a4e7f0",
+   "title": "Senior SCM Functional consultant (Supply Chain Planning)",
+   "company": "Oracle",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://www.linkedin.com/jobs/view/4495705900",
+   "source": "linkedin",
+   "sources": [
+    "linkedin"
+   ],
+   "posted": "2026-12-03",
+   "exp": "",
+   "remote": false,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
+   "score": 65,
+   "new": false
+  },
+  {
+   "id": "6c56e4a7c358",
+   "title": "Supply Chain Plan&Analyt Assoc Manager",
+   "company": "Accenture in India",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://www.linkedin.com/jobs/view/4497893956",
+   "source": "linkedin",
+   "sources": [
+    "linkedin"
+   ],
+   "posted": "2026-12-03",
+   "exp": "",
+   "remote": false,
+   "first_seen": "2026-12-05",
+   "last_seen": "2026-12-05",
+   "score": 65,
+   "new": false
+  },
+  {
+   "id": "7a7935682094",
+   "title": "Supply Chain Technical Analyst",
+   "company": "Intel",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://www.linkedin.com/jobs/view/4497778439",
+   "source": "linkedin",
+   "sources": [
+    "linkedin",
+    "indeed"
+   ],
+   "posted": "2026-12-06",
+   "exp": "",
+   "remote": false,
+   "first_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "score": 63,
    "new": false
   },
@@ -758,7 +740,7 @@
    "exp": "",
    "remote": false,
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "score": 62,
    "new": false
   },
@@ -776,7 +758,7 @@
    "exp": "2-6 yrs",
    "remote": false,
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "score": 62,
    "new": false
   },
@@ -1173,7 +1155,7 @@
    "exp": "3-6 yrs",
    "remote": false,
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "score": 60,
    "new": false
   },
@@ -1209,7 +1191,7 @@
    "exp": "",
    "remote": false,
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "score": 60,
    "new": false
   },
@@ -1245,7 +1227,7 @@
    "exp": "",
    "remote": false,
    "first_seen": "2026-11-27",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "score": 60,
    "new": false
   },
@@ -1263,7 +1245,7 @@
    "exp": "",
    "remote": false,
    "first_seen": "2026-11-27",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "score": 60,
    "new": false
   },
@@ -1281,7 +1263,7 @@
    "exp": "",
    "remote": false,
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "score": 60,
    "new": false
   },
@@ -1317,7 +1299,7 @@
    "exp": "",
    "remote": false,
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "score": 60,
    "new": false
   },
@@ -1335,7 +1317,7 @@
    "exp": "",
    "remote": false,
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "score": 60,
    "new": false
   },
@@ -1353,7 +1335,7 @@
    "exp": "",
    "remote": false,
    "first_seen": "2026-11-27",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "score": 60,
    "new": false
   },
@@ -1371,7 +1353,7 @@
    "exp": "",
    "remote": false,
    "first_seen": "2026-11-27",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "score": 60,
    "new": false
   },
@@ -1389,7 +1371,7 @@
    "exp": "",
    "remote": false,
    "first_seen": "2026-11-27",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "score": 60,
    "new": false
   },
@@ -1412,149 +1394,22 @@
    "new": false
   },
   {
-   "id": "f116a79211fd",
-   "title": "Engineer Planning (ADP)",
-   "company": "Vision Thru Hr Solutions",
-   "location": "Bengaluru(Sanjeevini Nagar), Hyderabad(Medchal & Kalkal Village), Greater Noida(Ecotech 1 Extension), India",
-   "url": "https://www.naukri.com/job-listings-engineer-planning-adp-vision-thru-hr-solutions-hyderabad-bengaluru-greater-noida-2-to-4-years-230626033343",
+   "id": "255777d4abaf",
+   "title": "Sr. Workplace Space Planner",
+   "company": "Jones Lang Lasalle Property Consultants",
+   "location": "Bengaluru, India",
+   "url": "https://www.naukri.com/job-listings-sr-workplace-space-planner-jones-lang-lasalle-property-consultants-india-pv-t-ltd-bengaluru-5-to-10-years-071226923089",
    "source": "naukri",
    "sources": [
     "naukri"
    ],
-   "posted": "2026-12-06",
-   "exp": "2-4 yrs",
+   "posted": "2026-12-07",
+   "exp": "5-10 yrs",
    "remote": false,
-   "first_seen": "2026-12-06",
-   "last_seen": "2026-12-06",
+   "first_seen": "2026-12-07",
+   "last_seen": "2026-12-07",
    "score": 55,
    "new": true
-  },
-  {
-   "id": "f2a52dfdcfc3",
-   "title": "Walk-in || Production Planning & Purchase",
-   "company": "Alliance Jobz Bangalore",
-   "location": "Bengaluru(Dabaspete), India",
-   "url": "https://www.naukri.com/job-listings-production-planning-purchase-alliance-jobz-bangalore-bengaluru-5-to-7-years-061226002126",
-   "source": "naukri",
-   "sources": [
-    "naukri"
-   ],
-   "posted": "2026-12-06",
-   "exp": "5-7 yrs",
-   "remote": false,
-   "first_seen": "2026-12-06",
-   "last_seen": "2026-12-06",
-   "score": 55,
-   "new": true
-  },
-  {
-   "id": "aba4e07c6222",
-   "title": "Analyst - Supply and Demand Planning",
-   "company": "Unisys",
-   "location": "Bengaluru East, Karnataka, India",
-   "url": "https://www.linkedin.com/jobs/view/4480117846",
-   "source": "linkedin",
-   "sources": [
-    "linkedin"
-   ],
-   "posted": "2026-12-03",
-   "exp": "",
-   "remote": false,
-   "first_seen": "2026-12-04",
-   "last_seen": "2026-12-06",
-   "score": 58,
-   "new": false
-  },
-  {
-   "id": "534fa440c426",
-   "title": "Analyst, Planning & Scheduling",
-   "company": "Concentrix",
-   "location": "Bengaluru East, Karnataka, India",
-   "url": "https://www.linkedin.com/jobs/view/4480070133",
-   "source": "linkedin",
-   "sources": [
-    "linkedin"
-   ],
-   "posted": "2026-12-03",
-   "exp": "",
-   "remote": false,
-   "first_seen": "2026-12-05",
-   "last_seen": "2026-12-05",
-   "score": 58,
-   "new": false
-  },
-  {
-   "id": "3d544a2f2a4b",
-   "title": "Capacity & Planning Lead",
-   "company": "ANZ",
-   "location": "Bengaluru, Karnataka, India",
-   "url": "https://www.linkedin.com/jobs/view/4498144523",
-   "source": "linkedin",
-   "sources": [
-    "linkedin",
-    "indeed"
-   ],
-   "posted": "2026-12-03",
-   "exp": "",
-   "remote": false,
-   "first_seen": "2026-12-04",
-   "last_seen": "2026-12-06",
-   "score": 58,
-   "new": false
-  },
-  {
-   "id": "7a11d891c4ae",
-   "title": "SAC Planning and Reporting Consultant",
-   "company": "Infosys",
-   "location": "Bengaluru East, Karnataka, India",
-   "url": "https://www.linkedin.com/jobs/view/4472304315",
-   "source": "linkedin",
-   "sources": [
-    "linkedin"
-   ],
-   "posted": "2026-12-03",
-   "exp": "",
-   "remote": false,
-   "first_seen": "2026-11-21",
-   "last_seen": "2026-12-06",
-   "score": 58,
-   "new": false
-  },
-  {
-   "id": "f579faebdfce",
-   "title": "Sales Planning Manager",
-   "company": "Tally Solutions Pvt Ltd",
-   "location": "Bengaluru, Karnataka, India",
-   "url": "https://www.linkedin.com/jobs/view/4488653891",
-   "source": "linkedin",
-   "sources": [
-    "linkedin"
-   ],
-   "posted": "2026-12-03",
-   "exp": "",
-   "remote": false,
-   "first_seen": "2026-11-21",
-   "last_seen": "2026-12-06",
-   "score": 58,
-   "new": false
-  },
-  {
-   "id": "1e4af5da0982",
-   "title": "Sr. Associate I, Business Planning & Analysis",
-   "company": "Alcon",
-   "location": "Bengaluru, Karnataka, India",
-   "url": "https://www.linkedin.com/jobs/view/4498134841",
-   "source": "linkedin",
-   "sources": [
-    "linkedin"
-   ],
-   "posted": "2026-12-03",
-   "exp": "",
-   "remote": false,
-   "first_seen": "2026-12-04",
-   "last_seen": "2026-12-06",
-   "score": 58,
-   "new": false
   },
   {
    "id": "b28f249a2ccd",
@@ -1570,6 +1425,60 @@
    "exp": "",
    "remote": false,
    "first_seen": "2026-12-05",
+   "last_seen": "2026-12-07",
+   "score": 58,
+   "new": false
+  },
+  {
+   "id": "263644d5d844",
+   "title": "AMS Cloud EPM Planning Consultant",
+   "company": "Peloton Consulting Group",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://www.linkedin.com/jobs/view/4474553030",
+   "source": "linkedin",
+   "sources": [
+    "linkedin"
+   ],
+   "posted": "2026-12-05",
+   "exp": "",
+   "remote": false,
+   "first_seen": "2026-11-21",
+   "last_seen": "2026-12-07",
+   "score": 58,
+   "new": false
+  },
+  {
+   "id": "6e2a26d6348a",
+   "title": "Oracle Cloud Planning Consultant",
+   "company": "Infosys",
+   "location": "Bengaluru East, Karnataka, India",
+   "url": "https://www.linkedin.com/jobs/view/4472550835",
+   "source": "linkedin",
+   "sources": [
+    "linkedin"
+   ],
+   "posted": "2026-12-05",
+   "exp": "",
+   "remote": false,
+   "first_seen": "2026-11-21",
+   "last_seen": "2026-12-07",
+   "score": 58,
+   "new": false
+  },
+  {
+   "id": "a05b79a4037a",
+   "title": "SAP SAC Planning Consultant",
+   "company": "Capgemini",
+   "location": "Bengaluru, Hyderabad, Pune, India",
+   "url": "https://www.naukri.com/job-listings-sap-sac-planning-consultant-capgemini-hyderabad-pune-bengaluru-5-to-10-years-240926020207",
+   "source": "naukri",
+   "sources": [
+    "naukri"
+   ],
+   "posted": "2026-12-05",
+   "exp": "5-10 yrs",
+   "remote": false,
+   "first_seen": "2026-12-06",
    "last_seen": "2026-12-06",
    "score": 58,
    "new": false
@@ -1606,24 +1515,60 @@
    "exp": "",
    "remote": false,
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "score": 57,
    "new": false
   },
   {
-   "id": "5fe5096e6869",
-   "title": "Blue Yonder Demand Planning",
-   "company": "algoleap",
-   "location": "Bengaluru, Karnataka, India",
-   "url": "https://www.linkedin.com/jobs/view/4433932754",
+   "id": "0afec71c97ff",
+   "title": "Supply Chain Strategy and Optimization",
+   "company": "Shell",
+   "location": "Bengaluru East, Karnataka, India",
+   "url": "https://www.linkedin.com/jobs/view/4480232829",
    "source": "linkedin",
    "sources": [
     "linkedin"
    ],
-   "posted": "2026-12-05",
+   "posted": "2026-12-04",
    "exp": "",
    "remote": false,
-   "first_seen": "2026-11-21",
+   "first_seen": "2026-12-07",
+   "last_seen": "2026-12-07",
+   "score": 50,
+   "new": true
+  },
+  {
+   "id": "f116a79211fd",
+   "title": "Engineer Planning (ADP)",
+   "company": "Vision Thru Hr Solutions",
+   "location": "Bengaluru(Sanjeevini Nagar), Hyderabad(Medchal & Kalkal Village), Greater Noida(Ecotech 1 Extension), India",
+   "url": "https://www.naukri.com/job-listings-engineer-planning-adp-vision-thru-hr-solutions-hyderabad-bengaluru-greater-noida-2-to-4-years-230626033343",
+   "source": "naukri",
+   "sources": [
+    "naukri"
+   ],
+   "posted": "2026-12-06",
+   "exp": "2-4 yrs",
+   "remote": false,
+   "first_seen": "2026-12-06",
+   "last_seen": "2026-12-06",
+   "score": 55,
+   "new": false
+  },
+  {
+   "id": "f2a52dfdcfc3",
+   "title": "Walk-in || Production Planning & Purchase",
+   "company": "Alliance Jobz Bangalore",
+   "location": "Bengaluru(Dabaspete), India",
+   "url": "https://www.naukri.com/job-listings-production-planning-purchase-alliance-jobz-bangalore-bengaluru-5-to-7-years-061226002126",
+   "source": "naukri",
+   "sources": [
+    "naukri"
+   ],
+   "posted": "2026-12-06",
+   "exp": "5-7 yrs",
+   "remote": false,
+   "first_seen": "2026-12-06",
    "last_seen": "2026-12-06",
    "score": 55,
    "new": false
@@ -1678,61 +1623,7 @@
    "exp": "2+ yrs",
    "remote": false,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-06",
-   "score": 53,
-   "new": false
-  },
-  {
-   "id": "574cdd22c7fa",
-   "title": "Senior Functional Consultant - Oracle Fusion Financials",
-   "company": "Epam Systems",
-   "location": "Bengaluru, Hyderabad, Chennai, India",
-   "url": "https://www.naukri.com/job-listings-senior-functional-consultant-oracle-fusion-financials-epam-systems-hyderabad-chennai-bengaluru-5-to-8-years-121026010502",
-   "source": "naukri",
-   "sources": [
-    "naukri"
-   ],
-   "posted": "2026-11-29",
-   "exp": "5-8 yrs",
-   "remote": false,
-   "first_seen": "2026-11-21",
-   "last_seen": "2026-11-30",
-   "score": 53,
-   "new": false
-  },
-  {
-   "id": "a2a4d00629b0",
-   "title": "Specialist - Forecasting Oncology",
-   "company": "AstraZeneca",
-   "location": "Bengaluru, Karnataka, India",
-   "url": "https://www.linkedin.com/jobs/view/4495624018",
-   "source": "linkedin",
-   "sources": [
-    "linkedin"
-   ],
-   "posted": "2026-11-29",
-   "exp": "",
-   "remote": false,
-   "first_seen": "2026-12-02",
-   "last_seen": "2026-12-04",
-   "score": 53,
-   "new": false
-  },
-  {
-   "id": "06e2c37dafc2",
-   "title": "WFM Resource Planning Analyst",
-   "company": "ResultsCX",
-   "location": "Greater Bengaluru Area",
-   "url": "https://www.linkedin.com/jobs/view/4436436641",
-   "source": "linkedin",
-   "sources": [
-    "linkedin"
-   ],
-   "posted": "2026-11-29",
-   "exp": "",
-   "remote": false,
-   "first_seen": "2026-11-21",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "score": 53,
    "new": false
   },
@@ -1912,7 +1803,7 @@
    "exp": "",
    "remote": false,
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "score": 53,
    "new": false
   },
@@ -1924,14 +1815,13 @@
    "url": "https://www.linkedin.com/jobs/view/4496730465",
    "source": "linkedin",
    "sources": [
-    "linkedin",
-    "indeed"
+    "linkedin"
    ],
    "posted": "2026-12-01",
    "exp": "",
    "remote": false,
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "score": 53,
    "new": false
   },
@@ -1985,7 +1875,7 @@
    "exp": "",
    "remote": false,
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "score": 53,
    "new": false
   },
@@ -2003,7 +1893,7 @@
    "exp": "",
    "remote": false,
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "score": 53,
    "new": false
   },
@@ -2093,7 +1983,7 @@
    "exp": "3-6 yrs",
    "remote": false,
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "score": 53,
    "new": false
   },
@@ -2111,7 +2001,7 @@
    "exp": "",
    "remote": false,
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "score": 53,
    "new": false
   },
@@ -2129,7 +2019,7 @@
    "exp": "5-9 yrs",
    "remote": false,
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "score": 53,
    "new": false
   },
@@ -2148,7 +2038,7 @@
    "exp": "",
    "remote": false,
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "score": 53,
    "new": false
   },
@@ -2185,6 +2075,115 @@
    "remote": false,
    "first_seen": "2026-12-03",
    "last_seen": "2026-12-03",
+   "score": 53,
+   "new": false
+  },
+  {
+   "id": "aba4e07c6222",
+   "title": "Analyst - Supply and Demand Planning",
+   "company": "Unisys",
+   "location": "Bengaluru East, Karnataka, India",
+   "url": "https://www.linkedin.com/jobs/view/4480117846",
+   "source": "linkedin",
+   "sources": [
+    "linkedin"
+   ],
+   "posted": "2026-12-03",
+   "exp": "",
+   "remote": false,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
+   "score": 53,
+   "new": false
+  },
+  {
+   "id": "534fa440c426",
+   "title": "Analyst, Planning & Scheduling",
+   "company": "Concentrix",
+   "location": "Bengaluru East, Karnataka, India",
+   "url": "https://www.linkedin.com/jobs/view/4480070133",
+   "source": "linkedin",
+   "sources": [
+    "linkedin"
+   ],
+   "posted": "2026-12-03",
+   "exp": "",
+   "remote": false,
+   "first_seen": "2026-12-05",
+   "last_seen": "2026-12-05",
+   "score": 53,
+   "new": false
+  },
+  {
+   "id": "3d544a2f2a4b",
+   "title": "Capacity & Planning Lead",
+   "company": "ANZ",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://www.linkedin.com/jobs/view/4498144523",
+   "source": "linkedin",
+   "sources": [
+    "linkedin",
+    "indeed"
+   ],
+   "posted": "2026-12-03",
+   "exp": "",
+   "remote": false,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
+   "score": 53,
+   "new": false
+  },
+  {
+   "id": "7a11d891c4ae",
+   "title": "SAC Planning and Reporting Consultant",
+   "company": "Infosys",
+   "location": "Bengaluru East, Karnataka, India",
+   "url": "https://www.linkedin.com/jobs/view/4472304315",
+   "source": "linkedin",
+   "sources": [
+    "linkedin"
+   ],
+   "posted": "2026-12-03",
+   "exp": "",
+   "remote": false,
+   "first_seen": "2026-11-21",
+   "last_seen": "2026-12-07",
+   "score": 53,
+   "new": false
+  },
+  {
+   "id": "f579faebdfce",
+   "title": "Sales Planning Manager",
+   "company": "Tally Solutions Pvt Ltd",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://www.linkedin.com/jobs/view/4488653891",
+   "source": "linkedin",
+   "sources": [
+    "linkedin"
+   ],
+   "posted": "2026-12-03",
+   "exp": "",
+   "remote": false,
+   "first_seen": "2026-11-21",
+   "last_seen": "2026-12-07",
+   "score": 53,
+   "new": false
+  },
+  {
+   "id": "1e4af5da0982",
+   "title": "Sr. Associate I, Business Planning & Analysis",
+   "company": "Alcon",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://www.linkedin.com/jobs/view/4498134841",
+   "source": "linkedin",
+   "sources": [
+    "linkedin"
+   ],
+   "posted": "2026-12-03",
+   "exp": "",
+   "remote": false,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-06",
    "score": 53,
    "new": false
   },
@@ -2328,7 +2327,7 @@
    "exp": "",
    "remote": false,
    "first_seen": "2026-11-27",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-07",
    "score": 52,
    "new": false
   },
@@ -2382,7 +2381,7 @@
    "exp": "3+ yrs",
    "remote": false,
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "score": 50,
    "new": false
   },
@@ -2400,43 +2399,25 @@
    "exp": "3+ yrs",
    "remote": false,
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "score": 50,
    "new": false
   },
   {
-   "id": "ffce994779af",
-   "title": "Blue Yonder Enterprise Supply Planning",
+   "id": "46eccb1cbe58",
+   "title": "Blue Yonder Sales & Operations Planning",
    "company": "algoleap",
    "location": "Bengaluru, Karnataka, India",
-   "url": "https://www.linkedin.com/jobs/view/4433934739",
+   "url": "https://www.linkedin.com/jobs/view/4433945417",
    "source": "linkedin",
    "sources": [
     "linkedin"
    ],
-   "posted": "2026-12-03",
+   "posted": "2026-12-04",
    "exp": "",
    "remote": false,
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-06",
-   "score": 50,
-   "new": false
-  },
-  {
-   "id": "a1f73bbc7f32",
-   "title": "Data Scientist - Demand Planning D430",
-   "company": "algoleap",
-   "location": "Bengaluru, Karnataka, India",
-   "url": "https://www.linkedin.com/jobs/view/4488519404",
-   "source": "linkedin",
-   "sources": [
-    "linkedin"
-   ],
-   "posted": "2026-12-03",
-   "exp": "",
-   "remote": false,
-   "first_seen": "2026-11-21",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "score": 50,
    "new": false
   },
@@ -2454,7 +2435,7 @@
    "exp": "",
    "remote": false,
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "score": 50,
    "new": false
   },
@@ -2472,7 +2453,7 @@
    "exp": "",
    "remote": false,
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "score": 50,
    "new": false
   },
@@ -2490,7 +2471,43 @@
    "exp": "",
    "remote": false,
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
+   "score": 50,
+   "new": false
+  },
+  {
+   "id": "5fe5096e6869",
+   "title": "Blue Yonder Demand Planning",
+   "company": "algoleap",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://www.linkedin.com/jobs/view/4433932754",
+   "source": "linkedin",
+   "sources": [
+    "linkedin"
+   ],
+   "posted": "2026-12-05",
+   "exp": "",
+   "remote": false,
+   "first_seen": "2026-11-21",
+   "last_seen": "2026-12-07",
+   "score": 50,
+   "new": false
+  },
+  {
+   "id": "fbc0890df6ab",
+   "title": "System Engineer: Demand Planning and Supply",
+   "company": "Bridgestone Americas",
+   "location": "Bangalore Urban, Karnataka, India",
+   "url": "https://www.linkedin.com/jobs/view/4463040198",
+   "source": "linkedin",
+   "sources": [
+    "linkedin"
+   ],
+   "posted": "2026-12-05",
+   "exp": "",
+   "remote": false,
+   "first_seen": "2026-11-21",
+   "last_seen": "2026-12-07",
    "score": 50,
    "new": false
   },
@@ -3213,7 +3230,7 @@
    "exp": "",
    "remote": false,
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "score": 48,
    "new": false
   },
@@ -3231,7 +3248,7 @@
    "exp": "",
    "remote": false,
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "score": 48,
    "new": false
   },
@@ -3267,7 +3284,7 @@
    "exp": "",
    "remote": false,
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "score": 48,
    "new": false
   },
@@ -3321,7 +3338,7 @@
    "exp": "",
    "remote": false,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "score": 48,
    "new": false
   },
@@ -3447,7 +3464,7 @@
    "exp": "",
    "remote": false,
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "score": 48,
    "new": false
   },
@@ -3465,7 +3482,7 @@
    "exp": "",
    "remote": false,
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "score": 48,
    "new": false
   },
@@ -3519,7 +3536,7 @@
    "exp": "",
    "remote": false,
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "score": 48,
    "new": false
   },
@@ -3537,7 +3554,7 @@
    "exp": "",
    "remote": false,
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "score": 48,
    "new": false
   },
@@ -3575,7 +3592,7 @@
    "exp": "",
    "remote": false,
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "score": 48,
    "new": false
   },
@@ -3647,7 +3664,7 @@
    "exp": "",
    "remote": false,
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "score": 48,
    "new": false
   },
@@ -3701,7 +3718,7 @@
    "exp": "",
    "remote": false,
    "first_seen": "2026-11-27",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "score": 48,
    "new": false
   },
@@ -3737,7 +3754,7 @@
    "exp": "5-10 yrs",
    "remote": false,
    "first_seen": "2026-11-27",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "score": 48,
    "new": false
   },
@@ -3773,7 +3790,7 @@
    "exp": "",
    "remote": false,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-07",
    "score": 48,
    "new": false
   },
@@ -3791,7 +3808,7 @@
    "exp": "",
    "remote": false,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "score": 48,
    "new": false
   },
@@ -3827,7 +3844,7 @@
    "exp": "5-10 yrs",
    "remote": false,
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "score": 48,
    "new": false
   },
@@ -3881,7 +3898,7 @@
    "exp": "",
    "remote": false,
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "score": 48,
    "new": false
   },
@@ -3935,7 +3952,7 @@
    "exp": "",
    "remote": false,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "score": 48,
    "new": false
   },
@@ -3953,7 +3970,7 @@
    "exp": "",
    "remote": false,
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "score": 48,
    "new": false
   },
@@ -3971,26 +3988,62 @@
    "exp": "",
    "remote": false,
    "first_seen": "2026-11-27",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "score": 48,
    "new": false
   },
   {
-   "id": "6d9688c23025",
-   "title": "Engineer II Supply Chain Technology",
-   "company": "Levi Strauss",
-   "location": "KA, India",
-   "url": "https://in.indeed.com/viewjob?jk=d0dd367af6dae6b3",
-   "source": "indeed",
+   "id": "574cdd22c7fa",
+   "title": "Senior Functional Consultant - Oracle Fusion Financials",
+   "company": "Epam Systems",
+   "location": "Bengaluru, Hyderabad, Chennai, India",
+   "url": "https://www.naukri.com/job-listings-senior-functional-consultant-oracle-fusion-financials-epam-systems-hyderabad-chennai-bengaluru-5-to-8-years-121026010502",
+   "source": "naukri",
    "sources": [
-    "indeed"
+    "naukri"
    ],
-   "posted": "2026-12-03",
-   "exp": "5+ yrs",
+   "posted": "2026-11-29",
+   "exp": "5-8 yrs",
    "remote": false,
-   "first_seen": "2026-12-04",
-   "last_seen": "2026-12-06",
-   "score": 47,
+   "first_seen": "2026-11-21",
+   "last_seen": "2026-11-30",
+   "score": 48,
+   "new": false
+  },
+  {
+   "id": "a2a4d00629b0",
+   "title": "Specialist - Forecasting Oncology",
+   "company": "AstraZeneca",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://www.linkedin.com/jobs/view/4495624018",
+   "source": "linkedin",
+   "sources": [
+    "linkedin"
+   ],
+   "posted": "2026-11-29",
+   "exp": "",
+   "remote": false,
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-04",
+   "score": 48,
+   "new": false
+  },
+  {
+   "id": "06e2c37dafc2",
+   "title": "WFM Resource Planning Analyst",
+   "company": "ResultsCX",
+   "location": "Greater Bengaluru Area",
+   "url": "https://www.linkedin.com/jobs/view/4436436641",
+   "source": "linkedin",
+   "sources": [
+    "linkedin"
+   ],
+   "posted": "2026-11-29",
+   "exp": "",
+   "remote": false,
+   "first_seen": "2026-11-21",
+   "last_seen": "2026-12-07",
+   "score": 48,
    "new": false
   },
   {
@@ -4043,7 +4096,7 @@
    "exp": "3+ yrs",
    "remote": false,
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "score": 45,
    "new": false
   },
@@ -4079,7 +4132,7 @@
    "exp": "5+ yrs",
    "remote": false,
    "first_seen": "2026-11-27",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "score": 45,
    "new": false
   },
@@ -4169,7 +4222,7 @@
    "exp": "",
    "remote": false,
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-07",
    "score": 45,
    "new": false
   },
@@ -4241,7 +4294,7 @@
    "exp": "",
    "remote": false,
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "score": 45,
    "new": false
   },
@@ -4277,7 +4330,7 @@
    "exp": "",
    "remote": false,
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-07",
    "score": 45,
    "new": false
   },
@@ -4313,80 +4366,80 @@
    "exp": "",
    "remote": false,
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "score": 45,
    "new": false
   },
   {
-   "id": "9560b01df518",
-   "title": "Inventory Assistant",
-   "company": "Steel Force Building Materials Trading",
-   "location": "KA, India",
-   "url": "https://in.indeed.com/viewjob?jk=eab714cdb7bce68a",
-   "source": "indeed",
+   "id": "ffce994779af",
+   "title": "Blue Yonder Enterprise Supply Planning",
+   "company": "algoleap",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://www.linkedin.com/jobs/view/4433934739",
+   "source": "linkedin",
    "sources": [
-    "indeed"
-   ],
-   "posted": "2026-12-06",
-   "exp": "1-2 yrs",
-   "remote": false,
-   "first_seen": "2026-12-06",
-   "last_seen": "2026-12-06",
-   "score": 40,
-   "new": true
-  },
-  {
-   "id": "b674102ebf30",
-   "title": "Amazon Inventory Manager",
-   "company": "Madhan Mohan Textiles Pvt Ltd",
-   "location": "KA, India",
-   "url": "https://in.indeed.com/viewjob?jk=b8f6e619c3f84bc6",
-   "source": "indeed",
-   "sources": [
-    "indeed"
-   ],
-   "posted": "2026-12-03",
-   "exp": "4+ yrs",
-   "remote": false,
-   "first_seen": "2026-12-05",
-   "last_seen": "2026-12-05",
-   "score": 43,
-   "new": false
-  },
-  {
-   "id": "afd14c668d95",
-   "title": "E-commerce Inventory Manager",
-   "company": "Madhan Mohan Textiles Pvt Ltd",
-   "location": "KA, India",
-   "url": "https://in.indeed.com/viewjob?jk=b8f6e619c3f84bc6",
-   "source": "indeed",
-   "sources": [
-    "indeed"
-   ],
-   "posted": "2026-12-03",
-   "exp": "4+ yrs",
-   "remote": false,
-   "first_seen": "2026-12-04",
-   "last_seen": "2026-12-04",
-   "score": 43,
-   "new": false
-  },
-  {
-   "id": "af3ececc3ce4",
-   "title": "Staff, Supply Chain Manager-Silicon",
-   "company": "d-Matrix",
-   "location": "KA, India",
-   "url": "https://in.indeed.com/viewjob?jk=34bbe1a377ca48a8",
-   "source": "indeed",
-   "sources": [
-    "indeed"
+    "linkedin"
    ],
    "posted": "2026-12-03",
    "exp": "",
    "remote": false,
+   "first_seen": "2026-11-21",
+   "last_seen": "2026-12-07",
+   "score": 45,
+   "new": false
+  },
+  {
+   "id": "a1f73bbc7f32",
+   "title": "Data Scientist - Demand Planning D430",
+   "company": "algoleap",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://www.linkedin.com/jobs/view/4488519404",
+   "source": "linkedin",
+   "sources": [
+    "linkedin"
+   ],
+   "posted": "2026-12-03",
+   "exp": "",
+   "remote": false,
+   "first_seen": "2026-11-21",
+   "last_seen": "2026-12-07",
+   "score": 45,
+   "new": false
+  },
+  {
+   "id": "6c33ca61f400",
+   "title": "SUPPLY CHAIN SUPPORT V",
+   "company": "TE Connectivity",
+   "location": "KA, India",
+   "url": "https://in.indeed.com/viewjob?jk=ce3455175f5b388d",
+   "source": "indeed",
+   "sources": [
+    "indeed"
+   ],
+   "posted": "2026-12-07",
+   "exp": "2-5 yrs",
+   "remote": false,
+   "first_seen": "2026-12-07",
+   "last_seen": "2026-12-07",
+   "score": 40,
+   "new": true
+  },
+  {
+   "id": "6d9688c23025",
+   "title": "Engineer II Supply Chain Technology",
+   "company": "Levi Strauss",
+   "location": "KA, India",
+   "url": "https://in.indeed.com/viewjob?jk=d0dd367af6dae6b3",
+   "source": "indeed",
+   "sources": [
+    "indeed"
+   ],
+   "posted": "2026-12-03",
+   "exp": "5+ yrs",
+   "remote": false,
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-06",
-   "score": 43,
+   "last_seen": "2026-12-07",
+   "score": 42,
    "new": false
   },
   {
@@ -4472,42 +4525,6 @@
     "linkedin"
    ],
    "posted": "2026-11-12",
-   "exp": "",
-   "remote": false,
-   "first_seen": "2026-11-21",
-   "last_seen": "2026-11-25",
-   "score": 40,
-   "new": false
-  },
-  {
-   "id": "46eccb1cbe58",
-   "title": "Blue Yonder Sales & Operations Planning",
-   "company": "algoleap",
-   "location": "Bengaluru, Karnataka, India",
-   "url": "https://www.linkedin.com/jobs/view/4433945417",
-   "source": "linkedin",
-   "sources": [
-    "linkedin"
-   ],
-   "posted": "2026-11-13",
-   "exp": "",
-   "remote": false,
-   "first_seen": "2026-11-21",
-   "last_seen": "2026-11-27",
-   "score": 40,
-   "new": false
-  },
-  {
-   "id": "fbc0890df6ab",
-   "title": "System Engineer: Demand Planning and Supply",
-   "company": "Bridgestone Americas",
-   "location": "Bangalore Urban, Karnataka, India",
-   "url": "https://www.linkedin.com/jobs/view/4463040198",
-   "source": "linkedin",
-   "sources": [
-    "linkedin"
-   ],
-   "posted": "2026-11-13",
    "exp": "",
    "remote": false,
    "first_seen": "2026-11-21",
@@ -4925,7 +4942,7 @@
    "exp": "",
    "remote": false,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "score": 40,
    "new": false
   },
@@ -4979,7 +4996,7 @@
    "exp": "",
    "remote": false,
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "score": 40,
    "new": false
   },
@@ -5051,7 +5068,7 @@
    "exp": "",
    "remote": false,
    "first_seen": "2026-11-22",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-07",
    "score": 40,
    "new": false
   },
@@ -5069,7 +5086,7 @@
    "exp": "",
    "remote": false,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-07",
    "score": 40,
    "new": false
   },
@@ -5146,6 +5163,24 @@
    "new": false
   },
   {
+   "id": "9560b01df518",
+   "title": "Inventory Assistant",
+   "company": "Steel Force Building Materials Trading",
+   "location": "KA, India",
+   "url": "https://in.indeed.com/viewjob?jk=eab714cdb7bce68a",
+   "source": "indeed",
+   "sources": [
+    "indeed"
+   ],
+   "posted": "2026-12-06",
+   "exp": "1-2 yrs",
+   "remote": false,
+   "first_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
+   "score": 40,
+   "new": false
+  },
+  {
    "id": "df35162c94a8",
    "title": "Senior Associate-Fulfilment Planner",
    "company": "Tesco",
@@ -5177,7 +5212,7 @@
    "exp": "",
    "remote": false,
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "score": 38,
    "new": false
   },
@@ -5213,7 +5248,7 @@
    "exp": "2+ yrs",
    "remote": false,
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "score": 38,
    "new": false
   },
@@ -5231,7 +5266,7 @@
    "exp": "",
    "remote": false,
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "score": 38,
    "new": false
   },
@@ -5249,6 +5284,60 @@
    "exp": "1-3 yrs",
    "remote": false,
    "first_seen": "2026-12-03",
+   "last_seen": "2026-12-07",
+   "score": 38,
+   "new": false
+  },
+  {
+   "id": "b674102ebf30",
+   "title": "Amazon Inventory Manager",
+   "company": "Madhan Mohan Textiles Pvt Ltd",
+   "location": "KA, India",
+   "url": "https://in.indeed.com/viewjob?jk=b8f6e619c3f84bc6",
+   "source": "indeed",
+   "sources": [
+    "indeed"
+   ],
+   "posted": "2026-12-03",
+   "exp": "4+ yrs",
+   "remote": false,
+   "first_seen": "2026-12-05",
+   "last_seen": "2026-12-07",
+   "score": 38,
+   "new": false
+  },
+  {
+   "id": "afd14c668d95",
+   "title": "E-commerce Inventory Manager",
+   "company": "Madhan Mohan Textiles Pvt Ltd",
+   "location": "KA, India",
+   "url": "https://in.indeed.com/viewjob?jk=b8f6e619c3f84bc6",
+   "source": "indeed",
+   "sources": [
+    "indeed"
+   ],
+   "posted": "2026-12-03",
+   "exp": "4+ yrs",
+   "remote": false,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "score": 38,
+   "new": false
+  },
+  {
+   "id": "af3ececc3ce4",
+   "title": "Staff, Supply Chain Manager-Silicon",
+   "company": "d-Matrix",
+   "location": "KA, India",
+   "url": "https://in.indeed.com/viewjob?jk=34bbe1a377ca48a8",
+   "source": "indeed",
+   "sources": [
+    "indeed"
+   ],
+   "posted": "2026-12-03",
+   "exp": "",
+   "remote": false,
+   "first_seen": "2026-12-04",
    "last_seen": "2026-12-06",
    "score": 38,
    "new": false
@@ -5573,7 +5662,7 @@
    "exp": "4-6 yrs",
    "remote": false,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "score": 33,
    "new": false
   },
@@ -5609,7 +5698,7 @@
    "exp": "5+ yrs",
    "remote": false,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "score": 33,
    "new": false
   },
@@ -5663,7 +5752,7 @@
    "exp": "2-8 yrs",
    "remote": false,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "score": 33,
    "new": false
   },
@@ -5681,7 +5770,7 @@
    "exp": "",
    "remote": false,
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "score": 33,
    "new": false
   },
@@ -5699,7 +5788,7 @@
    "exp": "2-5 yrs",
    "remote": false,
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "score": 33,
    "new": false
   },
@@ -5735,7 +5824,7 @@
    "exp": "3-5 yrs",
    "remote": false,
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-07",
    "score": 33,
    "new": false
   },
@@ -5771,7 +5860,7 @@
    "exp": "2+ yrs",
    "remote": false,
    "first_seen": "2026-11-27",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "score": 33,
    "new": false
   },
@@ -5789,7 +5878,7 @@
    "exp": "3-8 yrs",
    "remote": false,
    "first_seen": "2026-11-27",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "score": 33,
    "new": false
   },
@@ -5808,7 +5897,7 @@
    "exp": "",
    "remote": false,
    "first_seen": "2026-11-27",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "score": 33,
    "new": false
   },
@@ -5844,7 +5933,7 @@
    "exp": "5+ yrs",
    "remote": false,
    "first_seen": "2026-11-27",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "score": 33,
    "new": false
   },
@@ -5862,7 +5951,7 @@
    "exp": "",
    "remote": false,
    "first_seen": "2026-11-27",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "score": 33,
    "new": false
   },
@@ -5880,7 +5969,7 @@
    "exp": "3+ yrs",
    "remote": false,
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "score": 30,
    "new": false
   },
@@ -5898,7 +5987,7 @@
    "exp": "1+ yrs",
    "remote": false,
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "score": 30,
    "new": false
   },
@@ -6060,7 +6149,7 @@
    "exp": "",
    "remote": false,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "score": 25,
    "new": false
   },
@@ -6078,7 +6167,7 @@
    "exp": "5+ yrs",
    "remote": false,
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "score": 25,
    "new": false
   },
@@ -6096,7 +6185,7 @@
    "exp": "",
    "remote": false,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "score": 25,
    "new": false
   },
@@ -6114,7 +6203,7 @@
    "exp": "3+ yrs",
    "remote": false,
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "score": 25,
    "new": false
   },
@@ -6168,7 +6257,7 @@
    "exp": "4+ yrs",
    "remote": false,
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "score": 25,
    "new": false
   },
