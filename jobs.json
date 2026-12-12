@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-12 00:10 IST",
+ "updated": "2026-12-12 22:48 IST",
  "today": "2026-12-12",
- "total": 415,
+ "total": 420,
  "status": [
   {
    "source": "Anaplan",
@@ -12,7 +12,7 @@
   {
    "source": "linkedin",
    "ok": true,
-   "count": 360,
+   "count": 375,
    "error": ""
   },
   {
@@ -312,11 +312,47 @@
    "new": false
   },
   {
+   "id": "3105a489b18d",
+   "title": "Supply Chain Operations Analyst",
+   "company": "Accenture",
+   "location": "Bengaluru, India",
+   "url": "https://www.naukri.com/job-listings-supply-chain-operations-analyst-accenture-solutions-pvt-ltd-bengaluru-3-to-5-years-111226920930",
+   "source": "naukri",
+   "sources": [
+    "naukri"
+   ],
+   "posted": "2026-12-11",
+   "exp": "3-5 yrs",
+   "remote": false,
+   "first_seen": "2026-11-21",
+   "last_seen": "2026-12-12",
+   "score": 75,
+   "new": false
+  },
+  {
    "id": "a912fec452a4",
    "title": "Supply Chain Plan&Analyt Analyst",
    "company": "Accenture in India",
    "location": "Bengaluru, Karnataka, India",
-   "url": "https://www.linkedin.com/jobs/view/4501314050",
+   "url": "https://www.linkedin.com/jobs/view/4501095823",
+   "source": "linkedin",
+   "sources": [
+    "linkedin"
+   ],
+   "posted": "2026-12-11",
+   "exp": "",
+   "remote": false,
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-12",
+   "score": 75,
+   "new": false
+  },
+  {
+   "id": "484924887d93",
+   "title": "Supply Chain Plan&Analyt Associate",
+   "company": "Accenture in India",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://www.linkedin.com/jobs/view/4501093975",
    "source": "linkedin",
    "sources": [
     "linkedin"
@@ -586,7 +622,7 @@
    "title": "Supply Chain Plan&Analyt Senior Analyst",
    "company": "Accenture in India",
    "location": "Bengaluru, Karnataka, India",
-   "url": "https://www.linkedin.com/jobs/view/4500268282",
+   "url": "https://www.linkedin.com/jobs/view/4500252653",
    "source": "linkedin",
    "sources": [
     "linkedin"
@@ -832,6 +868,24 @@
    "last_seen": "2026-12-12",
    "score": 65,
    "new": false
+  },
+  {
+   "id": "cd9057487235",
+   "title": "PLANNING CONSULTANT II - INDIA",
+   "company": "Lumen Technologies",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://www.linkedin.com/jobs/view/4500243957",
+   "source": "linkedin",
+   "sources": [
+    "linkedin"
+   ],
+   "posted": "2026-12-09",
+   "exp": "",
+   "remote": false,
+   "first_seen": "2026-12-12",
+   "last_seen": "2026-12-12",
+   "score": 58,
+   "new": true
   },
   {
    "id": "3b7b44207d9b",
@@ -1208,24 +1262,6 @@
    "remote": false,
    "first_seen": "2026-11-29",
    "last_seen": "2026-11-29",
-   "score": 60,
-   "new": false
-  },
-  {
-   "id": "3105a489b18d",
-   "title": "Supply Chain Operations Analyst",
-   "company": "Accenture",
-   "location": "Bengaluru, India",
-   "url": "https://www.naukri.com/job-listings-supply-chain-operations-analyst-accenture-solutions-pvt-ltd-bengaluru-3-to-5-years-201126917233",
-   "source": "naukri",
-   "sources": [
-    "naukri"
-   ],
-   "posted": "2026-11-20",
-   "exp": "3-5 yrs",
-   "remote": false,
-   "first_seen": "2026-11-21",
-   "last_seen": "2026-11-24",
    "score": 60,
    "new": false
   },
@@ -1716,24 +1752,6 @@
    "new": false
   },
   {
-   "id": "484924887d93",
-   "title": "Supply Chain Plan&Analyt Associate",
-   "company": "Accenture in India",
-   "location": "Bengaluru, Karnataka, India",
-   "url": "https://www.linkedin.com/jobs/view/4498278819",
-   "source": "linkedin",
-   "sources": [
-    "linkedin"
-   ],
-   "posted": "2026-12-04",
-   "exp": "",
-   "remote": false,
-   "first_seen": "2026-12-09",
-   "last_seen": "2026-12-09",
-   "score": 60,
-   "new": false
-  },
-  {
    "id": "49df2143add7",
    "title": "Supply Chain Plan&Analyt Senior Analyst",
    "company": "Accenture",
@@ -1763,6 +1781,24 @@
    ],
    "posted": "2026-12-11",
    "exp": "2-6 yrs",
+   "remote": false,
+   "first_seen": "2026-12-12",
+   "last_seen": "2026-12-12",
+   "score": 55,
+   "new": true
+  },
+  {
+   "id": "77e94d981ed6",
+   "title": "Retail Store Planner",
+   "company": "Tesco Bengaluru",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://www.linkedin.com/jobs/view/4500114870",
+   "source": "linkedin",
+   "sources": [
+    "linkedin"
+   ],
+   "posted": "2026-12-11",
+   "exp": "",
    "remote": false,
    "first_seen": "2026-12-12",
    "last_seen": "2026-12-12",
@@ -2020,6 +2056,42 @@
    "first_seen": "2026-11-21",
    "last_seen": "2026-12-12",
    "score": 58,
+   "new": false
+  },
+  {
+   "id": "16883c18ae51",
+   "title": "SASA-IND-Supply Planner",
+   "company": "IKEA",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://www.linkedin.com/jobs/view/4500235667",
+   "source": "linkedin",
+   "sources": [
+    "linkedin"
+   ],
+   "posted": "2026-12-09",
+   "exp": "",
+   "remote": false,
+   "first_seen": "2026-12-12",
+   "last_seen": "2026-12-12",
+   "score": 50,
+   "new": true
+  },
+  {
+   "id": "71e70d60bed0",
+   "title": "Advance Planning Professional I",
+   "company": "Novo Nordisk",
+   "location": "Bengaluru East, Karnataka, India",
+   "url": "https://www.linkedin.com/jobs/view/4482556680",
+   "source": "linkedin",
+   "sources": [
+    "linkedin"
+   ],
+   "posted": "2026-12-11",
+   "exp": "",
+   "remote": false,
+   "first_seen": "2026-11-23",
+   "last_seen": "2026-12-12",
+   "score": 55,
    "new": false
   },
   {
@@ -2597,6 +2669,24 @@
    "remote": false,
    "first_seen": "2026-12-05",
    "last_seen": "2026-12-07",
+   "score": 52,
+   "new": false
+  },
+  {
+   "id": "ed93242fa96b",
+   "title": "Production Planner Engineer",
+   "company": "Tata Electronics",
+   "location": "Kolar, Karnataka, India",
+   "url": "https://www.linkedin.com/jobs/view/4483447070",
+   "source": "linkedin",
+   "sources": [
+    "linkedin"
+   ],
+   "posted": "2026-12-12",
+   "exp": "",
+   "remote": false,
+   "first_seen": "2026-11-21",
+   "last_seen": "2026-12-12",
    "score": 52,
    "new": false
   },
@@ -4291,7 +4381,7 @@
    "exp": "",
    "remote": false,
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-12",
    "score": 48,
    "new": false
   },
@@ -4694,6 +4784,24 @@
    "new": false
   },
   {
+   "id": "3ca77d7f0189",
+   "title": "Financial Planning & Analysis Specialist",
+   "company": "ABB",
+   "location": "KA, India",
+   "url": "https://in.indeed.com/viewjob?jk=2f9e61ac3e598eca",
+   "source": "indeed",
+   "sources": [
+    "indeed"
+   ],
+   "posted": "2026-12-10",
+   "exp": "4+ yrs",
+   "remote": false,
+   "first_seen": "2026-12-12",
+   "last_seen": "2026-12-12",
+   "score": 43,
+   "new": true
+  },
+  {
    "id": "5b5f0f475c60",
    "title": "Senior Operations Executive, Supply Chain",
    "company": "Amazon.com",
@@ -5067,7 +5175,7 @@
    "exp": "",
    "remote": false,
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-12",
    "score": 43,
    "new": false
   },
@@ -5428,24 +5536,6 @@
    "remote": false,
    "first_seen": "2026-11-21",
    "last_seen": "2026-12-03",
-   "score": 40,
-   "new": false
-  },
-  {
-   "id": "71e70d60bed0",
-   "title": "Advance Planning Professional I",
-   "company": "Novo Nordisk",
-   "location": "Bengaluru East, Karnataka, India",
-   "url": "https://www.linkedin.com/jobs/view/4482556680",
-   "source": "linkedin",
-   "sources": [
-    "linkedin"
-   ],
-   "posted": "2026-11-20",
-   "exp": "",
-   "remote": false,
-   "first_seen": "2026-11-23",
-   "last_seen": "2026-11-30",
    "score": 40,
    "new": false
   },
@@ -5985,7 +6075,7 @@
    "exp": "",
    "remote": false,
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-12",
    "score": 40,
    "new": false
   },
@@ -6093,7 +6183,7 @@
    "exp": "",
    "remote": false,
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-12",
    "score": 40,
    "new": false
   },
@@ -6186,6 +6276,24 @@
    "last_seen": "2026-12-12",
    "score": 40,
    "new": false
+  },
+  {
+   "id": "19d42dfae3c6",
+   "title": "Production Planning",
+   "company": "GE Vernova",
+   "location": "Hosur, Tamil Nadu, India",
+   "url": "https://www.linkedin.com/jobs/view/4499336842",
+   "source": "linkedin",
+   "sources": [
+    "linkedin"
+   ],
+   "posted": "2026-12-09",
+   "exp": "",
+   "remote": false,
+   "first_seen": "2026-12-12",
+   "last_seen": "2026-12-12",
+   "score": 35,
+   "new": true
   },
   {
    "id": "d5ba55ba6e92",
@@ -6328,24 +6436,6 @@
    "remote": false,
    "first_seen": "2026-11-21",
    "last_seen": "2026-11-30",
-   "score": 37,
-   "new": false
-  },
-  {
-   "id": "ed93242fa96b",
-   "title": "Production Planner Engineer",
-   "company": "Tata Electronics",
-   "location": "Kolar, Karnataka, India",
-   "url": "https://www.linkedin.com/jobs/view/4477129597",
-   "source": "linkedin",
-   "sources": [
-    "linkedin"
-   ],
-   "posted": "2026-11-20",
-   "exp": "",
-   "remote": false,
-   "first_seen": "2026-11-21",
-   "last_seen": "2026-12-04",
    "score": 37,
    "new": false
   },
@@ -7102,7 +7192,7 @@
    "exp": "4+ yrs",
    "remote": false,
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-12",
    "score": 33,
    "new": false
   },
