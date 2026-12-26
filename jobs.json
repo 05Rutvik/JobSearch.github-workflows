@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-25 14:58 IST",
- "today": "2026-12-25",
- "total": 410,
+ "updated": "2026-12-26 14:32 IST",
+ "today": "2026-12-26",
+ "total": 403,
  "status": [
   {
    "source": "Anaplan",
@@ -12,19 +12,19 @@
   {
    "source": "linkedin",
    "ok": true,
-   "count": 440,
+   "count": 455,
    "error": ""
   },
   {
    "source": "indeed",
    "ok": true,
-   "count": 317,
+   "count": 314,
    "error": ""
   },
   {
    "source": "naukri",
    "ok": true,
-   "count": 432,
+   "count": 426,
    "error": ""
   },
   {
@@ -57,7 +57,7 @@
    "first_seen": "2026-12-25",
    "last_seen": "2026-12-25",
    "score": 83,
-   "new": true
+   "new": false
   },
   {
    "id": "0f7e14fc3777",
@@ -199,170 +199,26 @@
    "exp": "2+ yrs",
    "remote": false,
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "score": 80,
    "new": false
   },
   {
-   "id": "e7fe569f0d6f",
-   "title": "Financial Planning and Analysis Manager",
-   "company": "Myntra",
-   "location": "Bengaluru, Karnataka, India",
-   "url": "https://www.linkedin.com/jobs/view/4505201396",
-   "source": "linkedin",
-   "sources": [
-    "linkedin"
-   ],
-   "posted": "2026-12-24",
-   "exp": "",
-   "remote": false,
-   "first_seen": "2026-12-25",
-   "last_seen": "2026-12-25",
-   "score": 75,
-   "new": true
-  },
-  {
-   "id": "9e8bc4a45a49",
-   "title": "Associate Planner",
-   "company": "Target in India",
-   "location": "Bengaluru, Karnataka, India",
-   "url": "https://www.linkedin.com/jobs/view/4504963619",
-   "source": "linkedin",
-   "sources": [
-    "linkedin"
-   ],
-   "posted": "2026-12-24",
-   "exp": "",
-   "remote": false,
-   "first_seen": "2026-12-24",
-   "last_seen": "2026-12-25",
-   "score": 75,
-   "new": false
-  },
-  {
-   "id": "34f51be8c9b8",
-   "title": "Oracle SCM Cloud Functional Consultant (Manufacturing, Costing, Pricing, Planning, Inventory, Order management, PDH)",
-   "company": "Oracle",
-   "location": "Bengaluru, Karnataka, India",
-   "url": "https://www.linkedin.com/jobs/view/4495445311",
-   "source": "linkedin",
-   "sources": [
-    "linkedin"
-   ],
-   "posted": "2026-12-24",
-   "exp": "",
-   "remote": false,
-   "first_seen": "2026-12-08",
-   "last_seen": "2026-12-25",
-   "score": 75,
-   "new": false
-  },
-  {
-   "id": "7fb7805bfe60",
-   "title": "Infor M3 - Supply Chain - Functional/Technical Consultant",
-   "company": "Deloitte Shared Services India",
-   "location": "Bengaluru, Delhi / NCR, Mumbai (All Areas), India",
-   "url": "https://www.naukri.com/job-listings-infor-m3-supply-chain-functional-technical-consultant-deloitte-shared-services-india-bengaluru-delhi-ncr-mumbai-all-areas-5-to-8-years-221226022978",
-   "source": "naukri",
-   "sources": [
-    "naukri"
-   ],
-   "posted": "2026-12-22",
-   "exp": "5-8 yrs",
-   "remote": false,
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-25",
-   "score": 70,
-   "new": false
-  },
-  {
-   "id": "ac326170fe82",
-   "title": "Labor Planning and Optimization Analyst",
-   "company": "Target in India",
-   "location": "Bengaluru East, Karnataka, India",
-   "url": "https://www.linkedin.com/jobs/view/4505424653",
-   "source": "linkedin",
-   "sources": [
-    "linkedin"
-   ],
-   "posted": "2026-12-22",
-   "exp": "",
-   "remote": false,
-   "first_seen": "2026-12-18",
-   "last_seen": "2026-12-23",
-   "score": 70,
-   "new": false
-  },
-  {
-   "id": "f226d8199619",
-   "title": "SAP Analytics Cloud Planning - Senior Associate",
+   "id": "a7271a858cc0",
+   "title": "Oracle Fusion Hcm Functional Consultant- Payroll, OTL, Absence,Benefit",
    "company": "PwC Acceleration Center India",
-   "location": "Bengaluru East, Karnataka, India",
-   "url": "https://www.linkedin.com/jobs/view/4478261804",
-   "source": "linkedin",
-   "sources": [
-    "linkedin"
-   ],
-   "posted": "2026-12-22",
-   "exp": "",
-   "remote": false,
-   "first_seen": "2026-11-21",
-   "last_seen": "2026-12-23",
-   "score": 70,
-   "new": false
-  },
-  {
-   "id": "72843789ecab",
-   "title": "Supply Chain Operations Senior Analyst",
-   "company": "Accenture",
-   "location": "Bengaluru, India",
-   "url": "https://www.naukri.com/job-listings-supply-chain-operations-senior-analyst-accenture-solutions-pvt-ltd-bengaluru-5-to-8-years-221226915592",
+   "location": "Bengaluru, Hyderabad, Chennai, India",
+   "url": "https://www.naukri.com/job-listings-oracle-fusion-hcm-functional-consultant-payroll-otl-absence-benefit-pwc-acceleration-center-india-hyderabad-chennai-bengaluru-5-to-10-years-111226039530",
    "source": "naukri",
    "sources": [
     "naukri"
    ],
-   "posted": "2026-12-22",
-   "exp": "5-8 yrs",
+   "posted": "2026-12-25",
+   "exp": "5-10 yrs",
    "remote": false,
-   "first_seen": "2026-12-19",
-   "last_seen": "2026-12-25",
-   "score": 70,
-   "new": false
-  },
-  {
-   "id": "a912fec452a4",
-   "title": "Supply Chain Plan&Analyt Analyst",
-   "company": "Accenture in India",
-   "location": "Bengaluru, Karnataka, India",
-   "url": "https://www.linkedin.com/jobs/view/4505131985",
-   "source": "linkedin",
-   "sources": [
-    "linkedin"
-   ],
-   "posted": "2026-12-22",
-   "exp": "",
-   "remote": false,
-   "first_seen": "2026-12-09",
-   "last_seen": "2026-12-25",
-   "score": 70,
-   "new": false
-  },
-  {
-   "id": "6c56e4a7c358",
-   "title": "Supply Chain Plan&Analyt Assoc Manager",
-   "company": "Accenture in India",
-   "location": "Bengaluru, Karnataka, India",
-   "url": "https://www.linkedin.com/jobs/view/4505144504",
-   "source": "linkedin",
-   "sources": [
-    "linkedin"
-   ],
-   "posted": "2026-12-22",
-   "exp": "",
-   "remote": false,
-   "first_seen": "2026-12-05",
-   "last_seen": "2026-12-25",
-   "score": 70,
+   "first_seen": "2026-12-12",
+   "last_seen": "2026-12-26",
+   "score": 75,
    "new": false
   },
   {
@@ -370,17 +226,17 @@
    "title": "Supply Chain Plan&Analyt Senior Analyst",
    "company": "Accenture in India",
    "location": "Bengaluru, Karnataka, India",
-   "url": "https://www.linkedin.com/jobs/view/4505144502",
+   "url": "https://www.linkedin.com/jobs/view/4495126845",
    "source": "linkedin",
    "sources": [
     "linkedin"
    ],
-   "posted": "2026-12-22",
+   "posted": "2026-12-25",
    "exp": "",
    "remote": false,
    "first_seen": "2026-11-27",
-   "last_seen": "2026-12-25",
-   "score": 70,
+   "last_seen": "2026-12-26",
+   "score": 75,
    "new": false
   },
   {
@@ -388,18 +244,36 @@
    "title": "Supply Chain Plan&Analyt Specialist",
    "company": "Accenture in India",
    "location": "Bengaluru, Karnataka, India",
-   "url": "https://www.linkedin.com/jobs/view/4505147519",
+   "url": "https://www.linkedin.com/jobs/view/4495121934",
    "source": "linkedin",
    "sources": [
     "linkedin"
    ],
-   "posted": "2026-12-22",
+   "posted": "2026-12-25",
    "exp": "",
    "remote": false,
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-25",
-   "score": 70,
+   "last_seen": "2026-12-26",
+   "score": 75,
    "new": false
+  },
+  {
+   "id": "2490f079351d",
+   "title": "Supply Chain Operations Senior Analyst",
+   "company": "Accenture in India",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://www.linkedin.com/jobs/view/4504896806",
+   "source": "linkedin",
+   "sources": [
+    "linkedin"
+   ],
+   "posted": "2026-12-21",
+   "exp": "",
+   "remote": false,
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-26",
+   "score": 65,
+   "new": true
   },
   {
    "id": "52ad5d4d9115",
@@ -415,7 +289,7 @@
    "exp": "2-4 yrs",
    "remote": false,
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "score": 70,
    "new": false
   },
@@ -451,7 +325,7 @@
    "exp": "4-9 yrs",
    "remote": false,
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "score": 70,
    "new": false
   },
@@ -487,7 +361,7 @@
    "exp": "1-3 yrs",
    "remote": false,
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "score": 70,
    "new": false
   },
@@ -505,7 +379,7 @@
    "exp": "3-5 yrs",
    "remote": false,
    "first_seen": "2026-12-12",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "score": 70,
    "new": false
   },
@@ -523,7 +397,61 @@
    "exp": "5-8 yrs",
    "remote": false,
    "first_seen": "2026-11-27",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
+   "score": 70,
+   "new": false
+  },
+  {
+   "id": "9e8bc4a45a49",
+   "title": "Associate Planner",
+   "company": "Target in India",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://www.linkedin.com/jobs/view/4504963619",
+   "source": "linkedin",
+   "sources": [
+    "linkedin"
+   ],
+   "posted": "2026-12-24",
+   "exp": "",
+   "remote": false,
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-26",
+   "score": 70,
+   "new": false
+  },
+  {
+   "id": "e7fe569f0d6f",
+   "title": "Financial Planning and Analysis Manager",
+   "company": "Myntra",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://www.linkedin.com/jobs/view/4505201396",
+   "source": "linkedin",
+   "sources": [
+    "linkedin"
+   ],
+   "posted": "2026-12-24",
+   "exp": "",
+   "remote": false,
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
+   "score": 70,
+   "new": false
+  },
+  {
+   "id": "34f51be8c9b8",
+   "title": "Oracle SCM Cloud Functional Consultant (Manufacturing, Costing, Pricing, Planning, Inventory, Order management, PDH)",
+   "company": "Oracle",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://www.linkedin.com/jobs/view/4495445311",
+   "source": "linkedin",
+   "sources": [
+    "linkedin"
+   ],
+   "posted": "2026-12-24",
+   "exp": "",
+   "remote": false,
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-26",
    "score": 70,
    "new": false
   },
@@ -649,7 +577,7 @@
    "exp": "",
    "remote": false,
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "score": 68,
    "new": false
   },
@@ -667,80 +595,26 @@
    "exp": "",
    "remote": false,
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "score": 68,
    "new": false
   },
   {
-   "id": "a4dce36514b0",
-   "title": "Labor Planning and Optimization Analyst",
-   "company": "Target",
-   "location": "Bengaluru, India",
-   "url": "https://www.naukri.com/job-listings-labor-planning-and-optimization-analyst-target-bengaluru-2-to-4-years-181226500276",
-   "source": "naukri",
-   "sources": [
-    "naukri"
-   ],
-   "posted": "2026-12-18",
-   "exp": "2-4 yrs",
-   "remote": false,
-   "first_seen": "2026-12-18",
-   "last_seen": "2026-12-24",
-   "score": 65,
-   "new": false
-  },
-  {
-   "id": "a7271a858cc0",
-   "title": "Oracle Fusion Hcm Functional Consultant- Payroll, OTL, Absence,Benefit",
+   "id": "489cb18d3032",
+   "title": "Assoicate - Integrated Planning",
    "company": "PwC Acceleration Center India",
-   "location": "Bengaluru, Hyderabad, Chennai, India",
-   "url": "https://www.naukri.com/job-listings-oracle-fusion-hcm-functional-consultant-payroll-otl-absence-benefit-pwc-acceleration-center-india-hyderabad-chennai-bengaluru-5-to-10-years-111226039530",
-   "source": "naukri",
-   "sources": [
-    "naukri"
-   ],
-   "posted": "2026-12-18",
-   "exp": "5-10 yrs",
-   "remote": false,
-   "first_seen": "2026-12-12",
-   "last_seen": "2026-12-19",
-   "score": 65,
-   "new": false
-  },
-  {
-   "id": "7061924e8648",
-   "title": "Sr Analyst - Demand Planning",
-   "company": "Levi Strauss",
-   "location": "Bengaluru, India",
-   "url": "https://www.naukri.com/job-listings-sr-analyst-demand-planning-levi-strauss-co-bengaluru-5-to-10-years-181226500654",
-   "source": "naukri",
-   "sources": [
-    "naukri"
-   ],
-   "posted": "2026-12-18",
-   "exp": "5-10 yrs",
-   "remote": false,
-   "first_seen": "2026-12-19",
-   "last_seen": "2026-12-25",
-   "score": 65,
-   "new": false
-  },
-  {
-   "id": "e2f96467e46a",
-   "title": "USI-EH27-Consulting-FT-BF-Financial Planning and Analysis Process- Senior Consultant, Functional Transformation",
-   "company": "Deloitte",
-   "location": "Bengaluru, Karnataka, India",
-   "url": "https://www.linkedin.com/jobs/view/4486709138",
+   "location": "Bengaluru East, Karnataka, India",
+   "url": "https://www.linkedin.com/jobs/view/4488928501",
    "source": "linkedin",
    "sources": [
     "linkedin"
    ],
-   "posted": "2026-12-18",
+   "posted": "2026-12-25",
    "exp": "",
    "remote": false,
-   "first_seen": "2026-11-27",
-   "last_seen": "2026-12-25",
-   "score": 65,
+   "first_seen": "2026-11-21",
+   "last_seen": "2026-12-26",
+   "score": 67,
    "new": false
   },
   {
@@ -757,7 +631,7 @@
    "exp": "",
    "remote": false,
    "first_seen": "2026-11-27",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "score": 65,
    "new": false
   },
@@ -775,7 +649,7 @@
    "exp": "",
    "remote": false,
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "score": 65,
    "new": false
   },
@@ -816,6 +690,114 @@
    "new": false
   },
   {
+   "id": "7fb7805bfe60",
+   "title": "Infor M3 - Supply Chain - Functional/Technical Consultant",
+   "company": "Deloitte Shared Services India",
+   "location": "Bengaluru, Delhi / NCR, Mumbai (All Areas), India",
+   "url": "https://www.naukri.com/job-listings-infor-m3-supply-chain-functional-technical-consultant-deloitte-shared-services-india-bengaluru-delhi-ncr-mumbai-all-areas-5-to-8-years-221226022978",
+   "source": "naukri",
+   "sources": [
+    "naukri"
+   ],
+   "posted": "2026-12-22",
+   "exp": "5-8 yrs",
+   "remote": false,
+   "first_seen": "2026-12-22",
+   "last_seen": "2026-12-26",
+   "score": 65,
+   "new": false
+  },
+  {
+   "id": "ac326170fe82",
+   "title": "Labor Planning and Optimization Analyst",
+   "company": "Target in India",
+   "location": "Bengaluru East, Karnataka, India",
+   "url": "https://www.linkedin.com/jobs/view/4505424653",
+   "source": "linkedin",
+   "sources": [
+    "linkedin"
+   ],
+   "posted": "2026-12-22",
+   "exp": "",
+   "remote": false,
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-23",
+   "score": 65,
+   "new": false
+  },
+  {
+   "id": "f226d8199619",
+   "title": "SAP Analytics Cloud Planning - Senior Associate",
+   "company": "PwC Acceleration Center India",
+   "location": "Bengaluru East, Karnataka, India",
+   "url": "https://www.linkedin.com/jobs/view/4478261804",
+   "source": "linkedin",
+   "sources": [
+    "linkedin"
+   ],
+   "posted": "2026-12-22",
+   "exp": "",
+   "remote": false,
+   "first_seen": "2026-11-21",
+   "last_seen": "2026-12-23",
+   "score": 65,
+   "new": false
+  },
+  {
+   "id": "72843789ecab",
+   "title": "Supply Chain Operations Senior Analyst",
+   "company": "Accenture",
+   "location": "Bengaluru, India",
+   "url": "https://www.naukri.com/job-listings-supply-chain-operations-senior-analyst-accenture-solutions-pvt-ltd-bengaluru-5-to-8-years-221226915592",
+   "source": "naukri",
+   "sources": [
+    "naukri"
+   ],
+   "posted": "2026-12-22",
+   "exp": "5-8 yrs",
+   "remote": false,
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-26",
+   "score": 65,
+   "new": false
+  },
+  {
+   "id": "a912fec452a4",
+   "title": "Supply Chain Plan&Analyt Analyst",
+   "company": "Accenture in India",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://www.linkedin.com/jobs/view/4505131985",
+   "source": "linkedin",
+   "sources": [
+    "linkedin"
+   ],
+   "posted": "2026-12-22",
+   "exp": "",
+   "remote": false,
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-26",
+   "score": 65,
+   "new": false
+  },
+  {
+   "id": "6c56e4a7c358",
+   "title": "Supply Chain Plan&Analyt Assoc Manager",
+   "company": "Accenture in India",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://www.linkedin.com/jobs/view/4505144504",
+   "source": "linkedin",
+   "sources": [
+    "linkedin"
+   ],
+   "posted": "2026-12-22",
+   "exp": "",
+   "remote": false,
+   "first_seen": "2026-12-05",
+   "last_seen": "2026-12-26",
+   "score": 65,
+   "new": false
+  },
+  {
    "id": "4e471c84659a",
    "title": "o9 Supply Chain Consultant",
    "company": "Ntech IT Solutions Private Limited",
@@ -829,16 +811,16 @@
    "exp": "4-12 yrs",
    "remote": false,
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "score": 63,
    "new": false
   },
   {
-   "id": "79cc2f04b09b",
-   "title": "Supply Chain Planning Manager",
-   "company": "Biocon",
+   "id": "802cc06ac698",
+   "title": "Supply Chain Business Analyst",
+   "company": "Qloron Pvt Ltd",
    "location": "Bengaluru, Karnataka, India",
-   "url": "https://www.linkedin.com/jobs/view/4503877708",
+   "url": "https://www.linkedin.com/jobs/view/4504985892",
    "source": "linkedin",
    "sources": [
     "linkedin"
@@ -846,8 +828,26 @@
    "posted": "2026-12-24",
    "exp": "",
    "remote": false,
-   "first_seen": "2026-12-24",
-   "last_seen": "2026-12-25",
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-26",
+   "score": 58,
+   "new": true
+  },
+  {
+   "id": "534fa440c426",
+   "title": "Analyst, Planning & Scheduling",
+   "company": "Concentrix",
+   "location": "Bengaluru East, Karnataka, India",
+   "url": "https://www.linkedin.com/jobs/view/4480070133",
+   "source": "linkedin",
+   "sources": [
+    "linkedin"
+   ],
+   "posted": "2026-12-25",
+   "exp": "",
+   "remote": false,
+   "first_seen": "2026-12-05",
+   "last_seen": "2026-12-26",
    "score": 63,
    "new": false
   },
@@ -865,9 +865,27 @@
    "exp": "",
    "remote": false,
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "score": 63,
    "new": false
+  },
+  {
+   "id": "8702c643f0e2",
+   "title": "Financial Planning & Analysis Representa",
+   "company": "Accenture in India",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://www.linkedin.com/jobs/view/4505106190",
+   "source": "linkedin",
+   "sources": [
+    "linkedin"
+   ],
+   "posted": "2026-12-21",
+   "exp": "",
+   "remote": false,
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-26",
+   "score": 57,
+   "new": true
   },
   {
    "id": "74fa94bf8b17",
@@ -883,7 +901,7 @@
    "exp": "5+ yrs",
    "remote": true,
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "score": 62,
    "new": false
   },
@@ -902,24 +920,6 @@
    "remote": false,
    "first_seen": "2026-11-24",
    "last_seen": "2026-12-07",
-   "score": 60,
-   "new": false
-  },
-  {
-   "id": "5e28bf1fd869",
-   "title": "S&C Global Network - AI - Supply Chain Analytics - Consultant",
-   "company": "Accenture",
-   "location": "Bengaluru, India",
-   "url": "https://www.naukri.com/job-listings-s-c-global-network-ai-supply-chain-analytics-consultant-accenture-solutions-pvt-ltd-bengaluru-5-to-10-years-251126919781",
-   "source": "naukri",
-   "sources": [
-    "naukri"
-   ],
-   "posted": "2026-11-25",
-   "exp": "5-10 yrs",
-   "remote": false,
-   "first_seen": "2026-11-25",
-   "last_seen": "2026-12-04",
    "score": 60,
    "new": false
   },
@@ -974,24 +974,6 @@
    "remote": false,
    "first_seen": "2026-12-02",
    "last_seen": "2026-12-12",
-   "score": 60,
-   "new": false
-  },
-  {
-   "id": "024f6d0a4325",
-   "title": "O9 Demand Planning",
-   "company": "Logic Planet",
-   "location": "Bengaluru, Hyderabad, Chennai, India",
-   "url": "https://www.naukri.com/job-listings-o9-demand-planning-logic-planet-hyderabad-chennai-bengaluru-4-to-7-years-021226010473",
-   "source": "naukri",
-   "sources": [
-    "naukri"
-   ],
-   "posted": "2026-12-02",
-   "exp": "4-7 yrs",
-   "remote": false,
-   "first_seen": "2026-12-03",
-   "last_seen": "2026-12-04",
    "score": 60,
    "new": false
   },
@@ -1423,7 +1405,7 @@
    "exp": "",
    "remote": false,
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "score": 60,
    "new": false
   },
@@ -1477,7 +1459,7 @@
    "exp": "",
    "remote": false,
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "score": 60,
    "new": false
   },
@@ -1495,7 +1477,7 @@
    "exp": "",
    "remote": false,
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-26",
    "score": 60,
    "new": false
   },
@@ -1513,7 +1495,7 @@
    "exp": "",
    "remote": false,
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "score": 60,
    "new": false
   },
@@ -1531,7 +1513,7 @@
    "exp": "",
    "remote": false,
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-26",
    "score": 60,
    "new": false
   },
@@ -1567,7 +1549,7 @@
    "exp": "4-7 yrs",
    "remote": true,
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "score": 60,
    "new": false
   },
@@ -1586,7 +1568,7 @@
    "exp": "",
    "remote": false,
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "score": 60,
    "new": false
   },
@@ -1604,243 +1586,117 @@
    "exp": "",
    "remote": false,
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "score": 60,
    "new": false
   },
   {
-   "id": "58e25182efdf",
-   "title": "Media Planner",
-   "company": "Bandhan Technologies",
+   "id": "a4dce36514b0",
+   "title": "Labor Planning and Optimization Analyst",
+   "company": "Target",
+   "location": "Bengaluru, India",
+   "url": "https://www.naukri.com/job-listings-labor-planning-and-optimization-analyst-target-bengaluru-2-to-4-years-181226500276",
+   "source": "naukri",
+   "sources": [
+    "naukri"
+   ],
+   "posted": "2026-12-18",
+   "exp": "2-4 yrs",
+   "remote": false,
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-24",
+   "score": 60,
+   "new": false
+  },
+  {
+   "id": "7061924e8648",
+   "title": "Sr Analyst - Demand Planning",
+   "company": "Levi Strauss",
+   "location": "Bengaluru, India",
+   "url": "https://www.naukri.com/job-listings-sr-analyst-demand-planning-levi-strauss-co-bengaluru-5-to-10-years-181226500654",
+   "source": "naukri",
+   "sources": [
+    "naukri"
+   ],
+   "posted": "2026-12-18",
+   "exp": "5-10 yrs",
+   "remote": false,
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-26",
+   "score": 60,
+   "new": false
+  },
+  {
+   "id": "e2f96467e46a",
+   "title": "USI-EH27-Consulting-FT-BF-Financial Planning and Analysis Process- Senior Consultant, Functional Transformation",
+   "company": "Deloitte",
    "location": "Bengaluru, Karnataka, India",
-   "url": "https://www.linkedin.com/jobs/view/4504998300",
+   "url": "https://www.linkedin.com/jobs/view/4486709138",
    "source": "linkedin",
    "sources": [
     "linkedin"
    ],
-   "posted": "2026-12-24",
+   "posted": "2026-12-18",
    "exp": "",
    "remote": false,
-   "first_seen": "2026-12-25",
-   "last_seen": "2026-12-25",
-   "score": 55,
-   "new": true
+   "first_seen": "2026-11-27",
+   "last_seen": "2026-12-26",
+   "score": 60,
+   "new": false
   },
   {
-   "id": "89ea71b494fa",
-   "title": "Supply Chain Coordinator (Third Party Payroll)- Bengaluru & Kolkata",
-   "company": "Le Human Resources Solutions",
-   "location": "Bengaluru(Basavangudi), Kolkata(Salt Lake), India",
-   "url": "https://www.naukri.com/job-listings-supply-chain-coordinator-third-party-payroll-bengaluru-kolkata-le-human-resources-solutions-kolkata-bengaluru-3-to-6-years-251226006961",
+   "id": "2147f4e5039a",
+   "title": "Oracle Ebs Finance Functional Consultant",
+   "company": "Vedamcloud Technologies",
+   "location": "India",
+   "url": "https://www.naukri.com/job-listings-oracle-ebs-finance-functional-consultant-vedamcloud-technologies-bengaluru-4-to-9-years-251226012018",
    "source": "naukri",
    "sources": [
     "naukri"
    ],
    "posted": "2026-12-25",
-   "exp": "3-6 yrs",
-   "remote": false,
-   "first_seen": "2026-12-25",
-   "last_seen": "2026-12-25",
+   "exp": "4-9 yrs",
+   "remote": true,
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-26",
    "score": 55,
    "new": true
   },
   {
-   "id": "80e0c92cd609",
-   "title": "Analyst , Supply Chain Analytics & Reporting",
-   "company": "Elanco Innovation And Alliance Centre",
-   "location": "Bengaluru(Outer Ring Road South), India",
-   "url": "https://www.naukri.com/job-listings-analyst-supply-chain-analytics-reporting-elanco-innovation-and-alliance-centre-bengaluru-2-to-5-years-221226017069",
-   "source": "naukri",
-   "sources": [
-    "naukri"
-   ],
-   "posted": "2026-12-22",
-   "exp": "2-5 yrs",
-   "remote": false,
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-23",
-   "score": 58,
-   "new": false
-  },
-  {
-   "id": "07d36c697b77",
-   "title": "Demand & Supply Planning, Logistics, Packaging, Distribution analyst",
-   "company": "Serving Skill",
-   "location": "Bengaluru, Hyderabad, Chennai, India",
-   "url": "https://www.naukri.com/job-listings-demand-supply-planning-logistics-packaging-distribution-analyst-serving-skill-hyderabad-chennai-bengaluru-5-to-10-years-221226028427",
-   "source": "naukri",
-   "sources": [
-    "naukri"
-   ],
-   "posted": "2026-12-22",
-   "exp": "5-10 yrs",
-   "remote": false,
-   "first_seen": "2026-12-23",
-   "last_seen": "2026-12-24",
-   "score": 58,
-   "new": false
-  },
-  {
-   "id": "3bb255550851",
-   "title": "Engagement Manager - Supply Chain Consulting",
-   "company": "Sigmoid",
+   "id": "7e4786a1f046",
+   "title": "Planning Engineer",
+   "company": "Neuraleap Group",
    "location": "Bengaluru, Karnataka, India",
-   "url": "https://www.linkedin.com/jobs/view/4505150959",
+   "url": "https://www.linkedin.com/jobs/view/4505252181",
    "source": "linkedin",
    "sources": [
     "linkedin"
    ],
-   "posted": "2026-12-22",
+   "posted": "2026-12-25",
    "exp": "",
    "remote": false,
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-24",
-   "score": 58,
-   "new": false
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-26",
+   "score": 55,
+   "new": true
   },
   {
-   "id": "aa84f6f4b896",
-   "title": "Financial Analysis & Planning Manager",
-   "company": "21K School",
-   "location": "Bengaluru, Karnataka, India",
-   "url": "https://www.linkedin.com/jobs/view/4504457571",
-   "source": "linkedin",
-   "sources": [
-    "linkedin"
-   ],
-   "posted": "2026-12-22",
-   "exp": "",
-   "remote": false,
-   "first_seen": "2026-12-23",
-   "last_seen": "2026-12-25",
-   "score": 58,
-   "new": false
-  },
-  {
-   "id": "0af14ec16d57",
-   "title": "Financial Planning Analyst",
-   "company": "Pace Digitek Limited",
+   "id": "d5e8088920c4",
+   "title": "Production Planning",
+   "company": "Varite",
    "location": "Bengaluru, India",
-   "url": "https://www.naukri.com/job-listings-financial-planning-analyst-pace-digitek-limited-bengaluru-2-to-5-years-041126020603",
+   "url": "https://www.naukri.com/job-listings-production-planning-varite-bengaluru-5-to-10-years-201226005706",
    "source": "naukri",
    "sources": [
     "naukri"
    ],
-   "posted": "2026-12-22",
-   "exp": "2-5 yrs",
-   "remote": false,
-   "first_seen": "2026-12-23",
-   "last_seen": "2026-12-23",
-   "score": 58,
-   "new": false
-  },
-  {
-   "id": "d671c4063a21",
-   "title": "Manager - Financial Planning and Analysis",
-   "company": "slice",
-   "location": "Bengaluru, Karnataka, India",
-   "url": "https://www.linkedin.com/jobs/view/4505150946",
-   "source": "linkedin",
-   "sources": [
-    "linkedin"
-   ],
-   "posted": "2026-12-22",
-   "exp": "",
-   "remote": false,
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-25",
-   "score": 58,
-   "new": false
-  },
-  {
-   "id": "fccafafbeaff",
-   "title": "Oracle Fusion SCM Functional Consultant- Bengaluru",
-   "company": "VGreenTek",
-   "location": "KA, India",
-   "url": "https://in.indeed.com/viewjob?jk=2de94d9adf159441",
-   "source": "indeed",
-   "sources": [
-    "indeed"
-   ],
-   "posted": "2026-12-22",
-   "exp": "5-8 yrs",
-   "remote": false,
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-25",
-   "score": 58,
-   "new": false
-  },
-  {
-   "id": "d97f9d8cdff2",
-   "title": "SAP PP Functional Consultant",
-   "company": "Tech Mahindra",
-   "location": "Bengaluru, Hyderabad, Chennai, India",
-   "url": "https://www.naukri.com/job-listings-sap-pp-functional-consultant-tech-mahindra-hyderabad-chennai-bengaluru-5-to-10-years-221226022176",
-   "source": "naukri",
-   "sources": [
-    "naukri"
-   ],
-   "posted": "2026-12-22",
+   "posted": "2026-12-25",
    "exp": "5-10 yrs",
    "remote": false,
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22",
-   "score": 58,
-   "new": false
-  },
-  {
-   "id": "eace151b2a29",
-   "title": "Sap Hcm Functional Consultant",
-   "company": "Lumbini Elite Solutions & Services",
-   "location": "Bengaluru, Nagpur, Jabalpur, India",
-   "url": "https://www.naukri.com/job-listings-sap-hcm-functional-consultant-lumbini-elite-solutions-services-nagpur-jabalpur-bengaluru-3-to-8-years-221226022453",
-   "source": "naukri",
-   "sources": [
-    "naukri"
-   ],
-   "posted": "2026-12-22",
-   "exp": "3-8 yrs",
-   "remote": false,
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22",
-   "score": 58,
-   "new": false
-  },
-  {
-   "id": "30641cd2da8c",
-   "title": "Senior Associate Engineer - Production Planning",
-   "company": "Collins Aerospace",
-   "location": "Bengaluru, Karnataka, India",
-   "url": "https://www.linkedin.com/jobs/view/4505172964",
-   "source": "linkedin",
-   "sources": [
-    "linkedin"
-   ],
-   "posted": "2026-12-22",
-   "exp": "",
-   "remote": false,
-   "first_seen": "2026-11-21",
-   "last_seen": "2026-12-24",
-   "score": 58,
-   "new": false
-  },
-  {
-   "id": "3423b9e74f30",
-   "title": "Workday Adaptive Planning and Integrations Specialist",
-   "company": "Infosys",
-   "location": "Bengaluru, Hyderabad, Chennai, India",
-   "url": "https://www.naukri.com/job-listings-workday-adaptive-planning-and-integrations-specialist-infosys-hyderabad-chennai-bengaluru-5-to-7-years-181226011077",
-   "source": "naukri",
-   "sources": [
-    "naukri"
-   ],
-   "posted": "2026-12-22",
-   "exp": "5-7 yrs",
-   "remote": false,
-   "first_seen": "2026-12-16",
-   "last_seen": "2026-12-22",
-   "score": 58,
-   "new": false
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-26",
+   "score": 55,
+   "new": true
   },
   {
    "id": "db0ab6879bbd",
@@ -1856,26 +1712,7 @@
    "exp": "",
    "remote": false,
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-25",
-   "score": 58,
-   "new": false
-  },
-  {
-   "id": "da5209ffa92e",
-   "title": "Analyst Supply Chain Analytics & Reporting",
-   "company": "Elanco",
-   "location": "Bengaluru, Karnataka, India",
-   "url": "https://www.linkedin.com/jobs/view/4503808206",
-   "source": "linkedin",
-   "sources": [
-    "linkedin",
-    "indeed"
-   ],
-   "posted": "2026-12-23",
-   "exp": "",
-   "remote": false,
-   "first_seen": "2026-12-24",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "score": 58,
    "new": false
   },
@@ -1893,7 +1730,7 @@
    "exp": "",
    "remote": false,
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "score": 58,
    "new": false
   },
@@ -1911,7 +1748,7 @@
    "exp": "",
    "remote": false,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "score": 58,
    "new": false
   },
@@ -1929,61 +1766,79 @@
    "exp": "5-10 yrs",
    "remote": false,
    "first_seen": "2026-11-27",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "score": 58,
    "new": false
   },
   {
-   "id": "25b1f850fe79",
-   "title": "Executive Production Planning and Control",
-   "company": "Tata Advanced Systems Limited",
+   "id": "79cc2f04b09b",
+   "title": "Supply Chain Planning Manager",
+   "company": "Biocon",
    "location": "Bengaluru, Karnataka, India",
-   "url": "https://www.linkedin.com/jobs/view/4502921730",
+   "url": "https://www.linkedin.com/jobs/view/4503877708",
    "source": "linkedin",
    "sources": [
     "linkedin"
    ],
-   "posted": "2026-12-18",
+   "posted": "2026-12-24",
    "exp": "",
    "remote": false,
-   "first_seen": "2026-12-19",
-   "last_seen": "2026-12-25",
-   "score": 57,
-   "new": false
-  },
-  {
-   "id": "7519c344ad29",
-   "title": "Supply Chain Management Business Processes -Functional",
-   "company": "Tata Consultancy Services",
-   "location": "Bengaluru(Whitefield +1), India",
-   "url": "https://www.naukri.com/job-listings-supply-chain-management-business-processes-functional-tata-consultancy-services-bengaluru-5-to-8-years-171226017998",
-   "source": "naukri",
-   "sources": [
-    "naukri"
-   ],
-   "posted": "2026-12-18",
-   "exp": "5-8 yrs",
-   "remote": false,
-   "first_seen": "2026-12-17",
-   "last_seen": "2026-12-21",
-   "score": 57,
-   "new": false
-  },
-  {
-   "id": "98fb38d60e5f",
-   "title": "Production Planning and Control Engineer",
-   "company": "Avalon Technologies",
-   "location": "Bengaluru(Whitefield), India",
-   "url": "https://www.naukri.com/job-listings-production-planning-and-control-engineer-avalon-technologies-bengaluru-4-to-6-years-201126021328",
-   "source": "naukri",
-   "sources": [
-    "naukri"
-   ],
-   "posted": "2026-12-24",
-   "exp": "4-6 yrs",
-   "remote": false,
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-26",
+   "score": 58,
+   "new": false
+  },
+  {
+   "id": "4a5ba47d8ce7",
+   "title": "Production Planning Expert",
+   "company": "Merck Life Science",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://www.linkedin.com/jobs/view/4445948437",
+   "source": "linkedin",
+   "sources": [
+    "linkedin"
+   ],
+   "posted": "2026-12-25",
+   "exp": "",
+   "remote": false,
+   "first_seen": "2026-11-21",
+   "last_seen": "2026-12-26",
+   "score": 55,
+   "new": false
+  },
+  {
+   "id": "ce023fd01c2f",
+   "title": "Resource Planning Executive",
+   "company": "Teleradiology Solutions",
+   "location": "Bangalore North Rural, Karnataka, India",
+   "url": "https://www.linkedin.com/jobs/view/4506359895",
+   "source": "linkedin",
+   "sources": [
+    "linkedin"
+   ],
+   "posted": "2026-12-25",
+   "exp": "",
+   "remote": false,
+   "first_seen": "2026-11-26",
+   "last_seen": "2026-12-26",
+   "score": 55,
+   "new": false
+  },
+  {
+   "id": "89ea71b494fa",
+   "title": "Supply Chain Coordinator (Third Party Payroll)- Bengaluru & Kolkata",
+   "company": "Le Human Resources Solutions",
+   "location": "Bengaluru(Basavangudi), Kolkata(Salt Lake), India",
+   "url": "https://www.naukri.com/job-listings-supply-chain-coordinator-third-party-payroll-bengaluru-kolkata-le-human-resources-solutions-kolkata-bengaluru-3-to-6-years-251226006961",
+   "source": "naukri",
+   "sources": [
+    "naukri"
+   ],
+   "posted": "2026-12-25",
+   "exp": "3-6 yrs",
+   "remote": false,
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
    "score": 55,
    "new": false
   },
@@ -2006,24 +1861,6 @@
    "new": false
   },
   {
-   "id": "25ecc81f15fa",
-   "title": "Planning & Fulfilment Specialist",
-   "company": "ABB",
-   "location": "Bengaluru East, Karnataka, India",
-   "url": "https://www.linkedin.com/jobs/view/4501939731",
-   "source": "linkedin",
-   "sources": [
-    "linkedin"
-   ],
-   "posted": "2026-12-14",
-   "exp": "",
-   "remote": false,
-   "first_seen": "2026-12-25",
-   "last_seen": "2026-12-25",
-   "score": 48,
-   "new": true
-  },
-  {
    "id": "65dad466cf96",
    "title": "Supply Planning consultant​-o9 Platform",
    "company": "Ntech IT Solutions Private Limited",
@@ -2037,205 +1874,7 @@
    "exp": "4-6 yrs",
    "remote": false,
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-25",
-   "score": 53,
-   "new": false
-  },
-  {
-   "id": "b959bfd98b7a",
-   "title": "Corporate Planning & Management - Procurement / Purchasing - Analyst - Bengaluru",
-   "company": "Goldman Sachs",
-   "location": "KA, India",
-   "url": "https://in.indeed.com/viewjob?jk=c275aa68e9945171",
-   "source": "indeed",
-   "sources": [
-    "indeed"
-   ],
-   "posted": "2026-12-18",
-   "exp": "3-5 yrs",
-   "remote": false,
-   "first_seen": "2026-12-19",
-   "last_seen": "2026-12-25",
-   "score": 53,
-   "new": false
-  },
-  {
-   "id": "a5b52024f027",
-   "title": "Functional Consultant",
-   "company": "Thoucentric",
-   "location": "Bengaluru, India",
-   "url": "https://www.naukri.com/job-listings-functional-consultant-thoucentric-bengaluru-4-to-6-years-181226011616",
-   "source": "naukri",
-   "sources": [
-    "naukri"
-   ],
-   "posted": "2026-12-18",
-   "exp": "4-6 yrs",
-   "remote": false,
-   "first_seen": "2026-12-18",
-   "last_seen": "2026-12-25",
-   "score": 53,
-   "new": false
-  },
-  {
-   "id": "c941eba6ca3c",
-   "title": "IND-Associate Analyst Supply Chain",
-   "company": "Lowe's India",
-   "location": "Bengaluru, Karnataka, India",
-   "url": "https://www.linkedin.com/jobs/view/4502928299",
-   "source": "linkedin",
-   "sources": [
-    "linkedin"
-   ],
-   "posted": "2026-12-18",
-   "exp": "",
-   "remote": false,
-   "first_seen": "2026-12-24",
-   "last_seen": "2026-12-25",
-   "score": 53,
-   "new": false
-  },
-  {
-   "id": "1c89b271f075",
-   "title": "Oracle EPBCS Techno-Functional Consultant",
-   "company": "Huptech HR Solutions",
-   "location": "Bengaluru, Karnataka, India",
-   "url": "https://www.linkedin.com/jobs/view/4502532001",
-   "source": "linkedin",
-   "sources": [
-    "linkedin"
-   ],
-   "posted": "2026-12-18",
-   "exp": "",
-   "remote": false,
-   "first_seen": "2026-12-19",
-   "last_seen": "2026-12-25",
-   "score": 53,
-   "new": false
-  },
-  {
-   "id": "e5cf40da6c28",
-   "title": "SAP Fieldglass Functional Consultant",
-   "company": "Tech Mahindra",
-   "location": "Bengaluru, Hyderabad, Chennai, India",
-   "url": "https://www.naukri.com/job-listings-sap-fieldglass-functional-consultant-tech-mahindra-hyderabad-chennai-bengaluru-5-to-10-years-191226000348",
-   "source": "naukri",
-   "sources": [
-    "naukri"
-   ],
-   "posted": "2026-12-18",
-   "exp": "5-10 yrs",
-   "remote": false,
-   "first_seen": "2026-12-19",
-   "last_seen": "2026-12-19",
-   "score": 53,
-   "new": false
-  },
-  {
-   "id": "14cef1989741",
-   "title": "Senior Associate - Resource Planning",
-   "company": "Tesco Bengaluru",
-   "location": "Bengaluru, Karnataka, India",
-   "url": "https://www.linkedin.com/jobs/view/4502410027",
-   "source": "linkedin",
-   "sources": [
-    "linkedin"
-   ],
-   "posted": "2026-12-18",
-   "exp": "",
-   "remote": false,
-   "first_seen": "2026-12-18",
-   "last_seen": "2026-12-22",
-   "score": 53,
-   "new": false
-  },
-  {
-   "id": "4e5037aceba5",
-   "title": "Senior Lead Advanced Analytics & Program Management, Supply Chain Transformation",
-   "company": "Sandisk",
-   "location": "Bengaluru, Karnataka, India",
-   "url": "https://www.linkedin.com/jobs/view/4492051602",
-   "source": "linkedin",
-   "sources": [
-    "linkedin"
-   ],
-   "posted": "2026-12-18",
-   "exp": "",
-   "remote": false,
-   "first_seen": "2026-11-22",
-   "last_seen": "2026-12-24",
-   "score": 53,
-   "new": false
-  },
-  {
-   "id": "794922724d9e",
-   "title": "Sr Analyst Deliver Planning",
-   "company": "Johnson & Johnson MedTech",
-   "location": "Bengaluru, Karnataka, India",
-   "url": "https://www.linkedin.com/jobs/view/4494109814",
-   "source": "linkedin",
-   "sources": [
-    "linkedin"
-   ],
-   "posted": "2026-12-18",
-   "exp": "",
-   "remote": false,
-   "first_seen": "2026-11-24",
-   "last_seen": "2026-12-23",
-   "score": 53,
-   "new": false
-  },
-  {
-   "id": "565ac5cee948",
-   "title": "Sr Functional Consultant _Demand Planning (D243)",
-   "company": "algoleap",
-   "location": "Bengaluru, Karnataka, India",
-   "url": "https://www.linkedin.com/jobs/view/4471440871",
-   "source": "linkedin",
-   "sources": [
-    "linkedin"
-   ],
-   "posted": "2026-12-18",
-   "exp": "",
-   "remote": false,
-   "first_seen": "2026-11-29",
-   "last_seen": "2026-12-25",
-   "score": 53,
-   "new": false
-  },
-  {
-   "id": "1bb55eb34baf",
-   "title": "Sr Functional Consultant _Supply Planning - CP(D312)",
-   "company": "algoleap",
-   "location": "Bangalore North Rural, Karnataka, India",
-   "url": "https://www.linkedin.com/jobs/view/4450172442",
-   "source": "linkedin",
-   "sources": [
-    "linkedin"
-   ],
-   "posted": "2026-12-18",
-   "exp": "",
-   "remote": false,
-   "first_seen": "2026-11-28",
-   "last_seen": "2026-12-25",
-   "score": 53,
-   "new": false
-  },
-  {
-   "id": "4c89f941250b",
-   "title": "Supply Chain Business Analyst Remote Job :: Local to Bengaluru Required",
-   "company": "KPG99 INC",
-   "location": "Bengaluru, Karnataka, India",
-   "url": "https://www.linkedin.com/jobs/view/4504129460",
-   "source": "linkedin",
-   "sources": [
-    "linkedin"
-   ],
-   "posted": "2026-12-18",
-   "exp": "",
-   "remote": true,
-   "first_seen": "2026-12-19",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "score": 53,
    "new": false
   },
@@ -2253,7 +1892,7 @@
    "exp": "",
    "remote": false,
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "score": 53,
    "new": false
   },
@@ -2271,7 +1910,7 @@
    "exp": "4-5 yrs",
    "remote": false,
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "score": 53,
    "new": false
   },
@@ -2289,7 +1928,7 @@
    "exp": "",
    "remote": false,
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "score": 53,
    "new": false
   },
@@ -2361,44 +2000,206 @@
    "exp": "5-10 yrs",
    "remote": false,
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "score": 53,
    "new": false
   },
   {
-   "id": "67f886181368",
-   "title": "Support Engineer -  BY/JDA Enterprise Supply Chain Planning(ESP)",
-   "company": "Blue Yonder",
-   "location": "Bengaluru East, Karnataka, India",
-   "url": "https://www.linkedin.com/jobs/view/4431480969",
-   "source": "linkedin",
+   "id": "80e0c92cd609",
+   "title": "Analyst , Supply Chain Analytics & Reporting",
+   "company": "Elanco Innovation And Alliance Centre",
+   "location": "Bengaluru(Outer Ring Road South), India",
+   "url": "https://www.naukri.com/job-listings-analyst-supply-chain-analytics-reporting-elanco-innovation-and-alliance-centre-bengaluru-2-to-5-years-221226017069",
+   "source": "naukri",
    "sources": [
-    "linkedin"
+    "naukri"
    ],
-   "posted": "2026-11-20",
-   "exp": "",
+   "posted": "2026-12-22",
+   "exp": "2-5 yrs",
    "remote": false,
-   "first_seen": "2026-11-21",
-   "last_seen": "2026-12-04",
-   "score": 52,
+   "first_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
+   "score": 53,
    "new": false
   },
   {
-   "id": "489cb18d3032",
-   "title": "Assoicate - Integrated Planning",
-   "company": "PwC Acceleration Center India",
-   "location": "Bengaluru East, Karnataka, India",
-   "url": "https://www.linkedin.com/jobs/view/4488928501",
+   "id": "07d36c697b77",
+   "title": "Demand & Supply Planning, Logistics, Packaging, Distribution analyst",
+   "company": "Serving Skill",
+   "location": "Bengaluru, Hyderabad, Chennai, India",
+   "url": "https://www.naukri.com/job-listings-demand-supply-planning-logistics-packaging-distribution-analyst-serving-skill-hyderabad-chennai-bengaluru-5-to-10-years-221226028427",
+   "source": "naukri",
+   "sources": [
+    "naukri"
+   ],
+   "posted": "2026-12-22",
+   "exp": "5-10 yrs",
+   "remote": false,
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
+   "score": 53,
+   "new": false
+  },
+  {
+   "id": "3bb255550851",
+   "title": "Engagement Manager - Supply Chain Consulting",
+   "company": "Sigmoid",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://www.linkedin.com/jobs/view/4505150959",
    "source": "linkedin",
    "sources": [
     "linkedin"
    ],
-   "posted": "2026-12-04",
+   "posted": "2026-12-22",
+   "exp": "",
+   "remote": false,
+   "first_seen": "2026-12-22",
+   "last_seen": "2026-12-26",
+   "score": 53,
+   "new": false
+  },
+  {
+   "id": "aa84f6f4b896",
+   "title": "Financial Analysis & Planning Manager",
+   "company": "21K School",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://www.linkedin.com/jobs/view/4504457571",
+   "source": "linkedin",
+   "sources": [
+    "linkedin"
+   ],
+   "posted": "2026-12-22",
+   "exp": "",
+   "remote": false,
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-26",
+   "score": 53,
+   "new": false
+  },
+  {
+   "id": "0af14ec16d57",
+   "title": "Financial Planning Analyst",
+   "company": "Pace Digitek Limited",
+   "location": "Bengaluru, India",
+   "url": "https://www.naukri.com/job-listings-financial-planning-analyst-pace-digitek-limited-bengaluru-2-to-5-years-041126020603",
+   "source": "naukri",
+   "sources": [
+    "naukri"
+   ],
+   "posted": "2026-12-22",
+   "exp": "2-5 yrs",
+   "remote": false,
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "score": 53,
+   "new": false
+  },
+  {
+   "id": "d671c4063a21",
+   "title": "Manager - Financial Planning and Analysis",
+   "company": "slice",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://www.linkedin.com/jobs/view/4505150946",
+   "source": "linkedin",
+   "sources": [
+    "linkedin"
+   ],
+   "posted": "2026-12-22",
+   "exp": "",
+   "remote": false,
+   "first_seen": "2026-12-22",
+   "last_seen": "2026-12-26",
+   "score": 53,
+   "new": false
+  },
+  {
+   "id": "fccafafbeaff",
+   "title": "Oracle Fusion SCM Functional Consultant- Bengaluru",
+   "company": "VGreenTek",
+   "location": "KA, India",
+   "url": "https://in.indeed.com/viewjob?jk=2de94d9adf159441",
+   "source": "indeed",
+   "sources": [
+    "indeed"
+   ],
+   "posted": "2026-12-22",
+   "exp": "5-8 yrs",
+   "remote": false,
+   "first_seen": "2026-12-22",
+   "last_seen": "2026-12-26",
+   "score": 53,
+   "new": false
+  },
+  {
+   "id": "d97f9d8cdff2",
+   "title": "SAP PP Functional Consultant",
+   "company": "Tech Mahindra",
+   "location": "Bengaluru, Hyderabad, Chennai, India",
+   "url": "https://www.naukri.com/job-listings-sap-pp-functional-consultant-tech-mahindra-hyderabad-chennai-bengaluru-5-to-10-years-221226022176",
+   "source": "naukri",
+   "sources": [
+    "naukri"
+   ],
+   "posted": "2026-12-22",
+   "exp": "5-10 yrs",
+   "remote": false,
+   "first_seen": "2026-12-22",
+   "last_seen": "2026-12-22",
+   "score": 53,
+   "new": false
+  },
+  {
+   "id": "eace151b2a29",
+   "title": "Sap Hcm Functional Consultant",
+   "company": "Lumbini Elite Solutions & Services",
+   "location": "Bengaluru, Nagpur, Jabalpur, India",
+   "url": "https://www.naukri.com/job-listings-sap-hcm-functional-consultant-lumbini-elite-solutions-services-nagpur-jabalpur-bengaluru-3-to-8-years-221226022453",
+   "source": "naukri",
+   "sources": [
+    "naukri"
+   ],
+   "posted": "2026-12-22",
+   "exp": "3-8 yrs",
+   "remote": false,
+   "first_seen": "2026-12-22",
+   "last_seen": "2026-12-22",
+   "score": 53,
+   "new": false
+  },
+  {
+   "id": "30641cd2da8c",
+   "title": "Senior Associate Engineer - Production Planning",
+   "company": "Collins Aerospace",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://www.linkedin.com/jobs/view/4505172964",
+   "source": "linkedin",
+   "sources": [
+    "linkedin"
+   ],
+   "posted": "2026-12-22",
    "exp": "",
    "remote": false,
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-18",
-   "score": 52,
+   "last_seen": "2026-12-24",
+   "score": 53,
+   "new": false
+  },
+  {
+   "id": "3423b9e74f30",
+   "title": "Workday Adaptive Planning and Integrations Specialist",
+   "company": "Infosys",
+   "location": "Bengaluru, Hyderabad, Chennai, India",
+   "url": "https://www.naukri.com/job-listings-workday-adaptive-planning-and-integrations-specialist-infosys-hyderabad-chennai-bengaluru-5-to-7-years-181226011077",
+   "source": "naukri",
+   "sources": [
+    "naukri"
+   ],
+   "posted": "2026-12-22",
+   "exp": "5-7 yrs",
+   "remote": false,
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-22",
+   "score": 53,
    "new": false
   },
   {
@@ -2510,75 +2311,39 @@
    "new": false
   },
   {
-   "id": "03d56cc24736",
-   "title": "AM/TL - SCM Merchandizing (MDM &Production Planning)",
-   "company": "Golden Opportunities",
-   "location": "Bengaluru, Gurugram, India",
-   "url": "https://www.naukri.com/job-listings-am-tl-scm-merchandizing-mdm-production-planning-golden-opportunities-pvt-ltd-gurugram-bengaluru-5-to-10-years-221226925352",
-   "source": "naukri",
+   "id": "25b1f850fe79",
+   "title": "Executive Production Planning and Control",
+   "company": "Tata Advanced Systems Limited",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://www.linkedin.com/jobs/view/4502921730",
+   "source": "linkedin",
    "sources": [
-    "naukri"
+    "linkedin"
    ],
-   "posted": "2026-12-22",
-   "exp": "5-10 yrs",
+   "posted": "2026-12-18",
+   "exp": "",
    "remote": false,
-   "first_seen": "2026-12-23",
-   "last_seen": "2026-12-23",
-   "score": 50,
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-26",
+   "score": 52,
    "new": false
   },
   {
-   "id": "bfc27ab3b272",
-   "title": "Content Planner : Mumbai : Max 8 LPA : Apply Now",
-   "company": "Outpace Consulting Services",
-   "location": "Bengaluru, Mumbai (All Areas), India",
-   "url": "https://www.naukri.com/job-listings-content-planner-mumbai-max-8-lpa-apply-now-outpace-consulting-services-bengaluru-mumbai-all-areas-1-to-5-years-210426011215",
+   "id": "7519c344ad29",
+   "title": "Supply Chain Management Business Processes -Functional",
+   "company": "Tata Consultancy Services",
+   "location": "Bengaluru(Whitefield +1), India",
+   "url": "https://www.naukri.com/job-listings-supply-chain-management-business-processes-functional-tata-consultancy-services-bengaluru-5-to-8-years-171226017998",
    "source": "naukri",
    "sources": [
     "naukri"
    ],
-   "posted": "2026-12-22",
-   "exp": "1-5 yrs",
+   "posted": "2026-12-18",
+   "exp": "5-8 yrs",
    "remote": false,
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22",
-   "score": 50,
-   "new": false
-  },
-  {
-   "id": "1099cf27f9d4",
-   "title": "F&A : Financial Planning & Analysis : Max 20 LPA : Apply Now",
-   "company": "Outpace Consulting Services",
-   "location": "Bengaluru, Noida, Chennai, India",
-   "url": "https://www.naukri.com/job-listings-f-a-financial-planning-analysis-max-20-lpa-apply-now-outpace-consulting-services-noida-chennai-bengaluru-5-to-10-years-081226052300",
-   "source": "naukri",
-   "sources": [
-    "naukri"
-   ],
-   "posted": "2026-12-22",
-   "exp": "5-10 yrs",
-   "remote": false,
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22",
-   "score": 50,
-   "new": false
-  },
-  {
-   "id": "8500c817e595",
-   "title": "Financial Planning and Consolidation",
-   "company": "Planafin Technologies",
-   "location": "Bengaluru, India",
-   "url": "https://www.naukri.com/job-listings-financial-planning-and-consolidation-planafin-technologies-bengaluru-5-to-15-years-221226034223",
-   "source": "naukri",
-   "sources": [
-    "naukri"
-   ],
-   "posted": "2026-12-22",
-   "exp": "5-15 yrs",
-   "remote": false,
-   "first_seen": "2026-12-23",
-   "last_seen": "2026-12-23",
-   "score": 50,
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-21",
+   "score": 52,
    "new": false
   },
   {
@@ -2613,7 +2378,7 @@
    "exp": "",
    "remote": false,
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "score": 50,
    "new": false
   },
@@ -2649,44 +2414,44 @@
    "exp": "2-4 yrs",
    "remote": false,
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "score": 50,
    "new": false
   },
   {
-   "id": "f3ba93684ce9",
-   "title": "Ralph Lauren Financial Planning & Analysis Analyst",
-   "company": "BoF Careers",
-   "location": "Bangalore Rural, Karnataka, India",
-   "url": "https://www.linkedin.com/jobs/view/4492534918",
+   "id": "58e25182efdf",
+   "title": "Media Planner",
+   "company": "Bandhan Technologies",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://www.linkedin.com/jobs/view/4504998300",
    "source": "linkedin",
    "sources": [
     "linkedin"
    ],
-   "posted": "2026-11-20",
+   "posted": "2026-12-24",
    "exp": "",
    "remote": false,
-   "first_seen": "2026-11-21",
-   "last_seen": "2026-12-04",
-   "score": 48,
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
+   "score": 50,
    "new": false
   },
   {
-   "id": "fb6125a9ded3",
-   "title": "Associate Planner - Distribution Planning",
-   "company": "Illumina",
-   "location": "Greater Bengaluru Area",
-   "url": "https://www.linkedin.com/jobs/view/4441950596",
-   "source": "linkedin",
+   "id": "98fb38d60e5f",
+   "title": "Production Planning and Control Engineer",
+   "company": "Avalon Technologies",
+   "location": "Bengaluru(Whitefield), India",
+   "url": "https://www.naukri.com/job-listings-production-planning-and-control-engineer-avalon-technologies-bengaluru-4-to-6-years-201126021328",
+   "source": "naukri",
    "sources": [
-    "linkedin"
+    "naukri"
    ],
-   "posted": "2026-11-23",
-   "exp": "",
+   "posted": "2026-12-24",
+   "exp": "4-6 yrs",
    "remote": false,
-   "first_seen": "2026-12-03",
-   "last_seen": "2026-12-04",
-   "score": 48,
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "score": 50,
    "new": false
   },
   {
@@ -2705,24 +2470,6 @@
    "remote": false,
    "first_seen": "2026-12-02",
    "last_seen": "2026-12-07",
-   "score": 48,
-   "new": false
-  },
-  {
-   "id": "33c69c283916",
-   "title": "Functional Consultant",
-   "company": "EdgeVerve",
-   "location": "Bengaluru, Karnataka, India",
-   "url": "https://www.linkedin.com/jobs/view/4494333036",
-   "source": "linkedin",
-   "sources": [
-    "linkedin"
-   ],
-   "posted": "2026-11-24",
-   "exp": "",
-   "remote": false,
-   "first_seen": "2026-11-25",
-   "last_seen": "2026-12-04",
    "score": 48,
    "new": false
   },
@@ -2907,24 +2654,6 @@
    "new": false
   },
   {
-   "id": "a2a4d00629b0",
-   "title": "Specialist - Forecasting Oncology",
-   "company": "AstraZeneca",
-   "location": "Bengaluru, Karnataka, India",
-   "url": "https://www.linkedin.com/jobs/view/4495624018",
-   "source": "linkedin",
-   "sources": [
-    "linkedin"
-   ],
-   "posted": "2026-11-29",
-   "exp": "",
-   "remote": false,
-   "first_seen": "2026-12-02",
-   "last_seen": "2026-12-04",
-   "score": 48,
-   "new": false
-  },
-  {
    "id": "06e2c37dafc2",
    "title": "WFM Resource Planning Analyst",
    "company": "ResultsCX",
@@ -3047,24 +2776,6 @@
    "remote": false,
    "first_seen": "2026-12-02",
    "last_seen": "2026-12-14",
-   "score": 48,
-   "new": false
-  },
-  {
-   "id": "eeaf8e471d80",
-   "title": "Techno-Functional Consultant – Flexcube Core",
-   "company": "WOWONI PRIVATE LIMITED",
-   "location": "Bengaluru South, Karnataka, India",
-   "url": "https://www.linkedin.com/jobs/view/4496254936",
-   "source": "linkedin",
-   "sources": [
-    "linkedin"
-   ],
-   "posted": "2026-12-01",
-   "exp": "",
-   "remote": false,
-   "first_seen": "2026-12-02",
-   "last_seen": "2026-12-04",
    "score": 48,
    "new": false
   },
@@ -3192,24 +2903,6 @@
    "remote": false,
    "first_seen": "2026-12-04",
    "last_seen": "2026-12-14",
-   "score": 48,
-   "new": false
-  },
-  {
-   "id": "534fa440c426",
-   "title": "Analyst, Planning & Scheduling",
-   "company": "Concentrix",
-   "location": "Bengaluru East, Karnataka, India",
-   "url": "https://www.linkedin.com/jobs/view/4480070133",
-   "source": "linkedin",
-   "sources": [
-    "linkedin"
-   ],
-   "posted": "2026-12-03",
-   "exp": "",
-   "remote": false,
-   "first_seen": "2026-12-05",
-   "last_seen": "2026-12-16",
    "score": 48,
    "new": false
   },
@@ -4039,7 +3732,7 @@
    "exp": "",
    "remote": false,
    "first_seen": "2026-12-13",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "score": 48,
    "new": false
   },
@@ -4057,7 +3750,7 @@
    "exp": "",
    "remote": false,
    "first_seen": "2026-11-22",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "score": 48,
    "new": false
   },
@@ -4098,6 +3791,24 @@
    "new": false
   },
   {
+   "id": "25ecc81f15fa",
+   "title": "Planning & Fulfilment Specialist",
+   "company": "ABB",
+   "location": "Bengaluru East, Karnataka, India",
+   "url": "https://www.linkedin.com/jobs/view/4501939731",
+   "source": "linkedin",
+   "sources": [
+    "linkedin"
+   ],
+   "posted": "2026-12-14",
+   "exp": "",
+   "remote": false,
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "score": 48,
+   "new": false
+  },
+  {
    "id": "8950f5b9b46a",
    "title": "Program Manager II, Supply Chain Inventory Planning",
    "company": "Google",
@@ -4112,7 +3823,7 @@
    "exp": "",
    "remote": false,
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "score": 48,
    "new": false
   },
@@ -4130,7 +3841,7 @@
    "exp": "",
    "remote": false,
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "score": 48,
    "new": false
   },
@@ -4166,7 +3877,7 @@
    "exp": "",
    "remote": false,
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "score": 48,
    "new": false
   },
@@ -4220,7 +3931,7 @@
    "exp": "",
    "remote": false,
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "score": 48,
    "new": false
   },
@@ -4238,7 +3949,7 @@
    "exp": "",
    "remote": false,
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "score": 48,
    "new": false
   },
@@ -4292,7 +4003,7 @@
    "exp": "",
    "remote": false,
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "score": 48,
    "new": false
   },
@@ -4310,7 +4021,7 @@
    "exp": "",
    "remote": false,
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "score": 48,
    "new": false
   },
@@ -4346,7 +4057,7 @@
    "exp": "",
    "remote": false,
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "score": 48,
    "new": false
   },
@@ -4382,7 +4093,7 @@
    "exp": "",
    "remote": false,
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-26",
    "score": 48,
    "new": false
   },
@@ -4436,7 +4147,7 @@
    "exp": "",
    "remote": false,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "score": 48,
    "new": false
   },
@@ -4472,7 +4183,7 @@
    "exp": "",
    "remote": false,
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "score": 48,
    "new": false
   },
@@ -4508,7 +4219,7 @@
    "exp": "",
    "remote": false,
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "score": 48,
    "new": false
   },
@@ -4580,7 +4291,7 @@
    "exp": "",
    "remote": false,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "score": 48,
    "new": false
   },
@@ -4688,7 +4399,7 @@
    "exp": "",
    "remote": false,
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "score": 48,
    "new": false
   },
@@ -4724,7 +4435,7 @@
    "exp": "",
    "remote": false,
    "first_seen": "2026-11-27",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "score": 48,
    "new": false
   },
@@ -4742,7 +4453,7 @@
    "exp": "",
    "remote": false,
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "score": 48,
    "new": false
   },
@@ -4760,7 +4471,7 @@
    "exp": "",
    "remote": false,
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "score": 48,
    "new": false
   },
@@ -4778,25 +4489,205 @@
    "exp": "",
    "remote": false,
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "score": 48,
    "new": false
   },
   {
-   "id": "27c56e54fe99",
-   "title": "Service Delivery Leader - Supply Chain Management 3",
-   "company": "Genpact",
+   "id": "b959bfd98b7a",
+   "title": "Corporate Planning & Management - Procurement / Purchasing - Analyst - Bengaluru",
+   "company": "Goldman Sachs",
    "location": "KA, India",
-   "url": "https://in.indeed.com/viewjob?jk=feb33e0b508ac726",
+   "url": "https://in.indeed.com/viewjob?jk=c275aa68e9945171",
    "source": "indeed",
    "sources": [
     "indeed"
    ],
-   "posted": "2026-12-24",
+   "posted": "2026-12-18",
+   "exp": "3-5 yrs",
+   "remote": false,
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-26",
+   "score": 48,
+   "new": false
+  },
+  {
+   "id": "a5b52024f027",
+   "title": "Functional Consultant",
+   "company": "Thoucentric",
+   "location": "Bengaluru, India",
+   "url": "https://www.naukri.com/job-listings-functional-consultant-thoucentric-bengaluru-4-to-6-years-181226011616",
+   "source": "naukri",
+   "sources": [
+    "naukri"
+   ],
+   "posted": "2026-12-18",
+   "exp": "4-6 yrs",
+   "remote": false,
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-26",
+   "score": 48,
+   "new": false
+  },
+  {
+   "id": "c941eba6ca3c",
+   "title": "IND-Associate Analyst Supply Chain",
+   "company": "Lowe's India",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://www.linkedin.com/jobs/view/4502928299",
+   "source": "linkedin",
+   "sources": [
+    "linkedin"
+   ],
+   "posted": "2026-12-18",
    "exp": "",
    "remote": false,
-   "first_seen": "2026-12-09",
-   "last_seen": "2026-12-25",
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-26",
+   "score": 48,
+   "new": false
+  },
+  {
+   "id": "1c89b271f075",
+   "title": "Oracle EPBCS Techno-Functional Consultant",
+   "company": "Huptech HR Solutions",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://www.linkedin.com/jobs/view/4502532001",
+   "source": "linkedin",
+   "sources": [
+    "linkedin"
+   ],
+   "posted": "2026-12-18",
+   "exp": "",
+   "remote": false,
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-26",
+   "score": 48,
+   "new": false
+  },
+  {
+   "id": "e5cf40da6c28",
+   "title": "SAP Fieldglass Functional Consultant",
+   "company": "Tech Mahindra",
+   "location": "Bengaluru, Hyderabad, Chennai, India",
+   "url": "https://www.naukri.com/job-listings-sap-fieldglass-functional-consultant-tech-mahindra-hyderabad-chennai-bengaluru-5-to-10-years-191226000348",
+   "source": "naukri",
+   "sources": [
+    "naukri"
+   ],
+   "posted": "2026-12-18",
+   "exp": "5-10 yrs",
+   "remote": false,
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19",
+   "score": 48,
+   "new": false
+  },
+  {
+   "id": "14cef1989741",
+   "title": "Senior Associate - Resource Planning",
+   "company": "Tesco Bengaluru",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://www.linkedin.com/jobs/view/4502410027",
+   "source": "linkedin",
+   "sources": [
+    "linkedin"
+   ],
+   "posted": "2026-12-18",
+   "exp": "",
+   "remote": false,
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-22",
+   "score": 48,
+   "new": false
+  },
+  {
+   "id": "4e5037aceba5",
+   "title": "Senior Lead Advanced Analytics & Program Management, Supply Chain Transformation",
+   "company": "Sandisk",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://www.linkedin.com/jobs/view/4492051602",
+   "source": "linkedin",
+   "sources": [
+    "linkedin"
+   ],
+   "posted": "2026-12-18",
+   "exp": "",
+   "remote": false,
+   "first_seen": "2026-11-22",
+   "last_seen": "2026-12-24",
+   "score": 48,
+   "new": false
+  },
+  {
+   "id": "794922724d9e",
+   "title": "Sr Analyst Deliver Planning",
+   "company": "Johnson & Johnson MedTech",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://www.linkedin.com/jobs/view/4494109814",
+   "source": "linkedin",
+   "sources": [
+    "linkedin"
+   ],
+   "posted": "2026-12-18",
+   "exp": "",
+   "remote": false,
+   "first_seen": "2026-11-24",
+   "last_seen": "2026-12-23",
+   "score": 48,
+   "new": false
+  },
+  {
+   "id": "565ac5cee948",
+   "title": "Sr Functional Consultant _Demand Planning (D243)",
+   "company": "algoleap",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://www.linkedin.com/jobs/view/4471440871",
+   "source": "linkedin",
+   "sources": [
+    "linkedin"
+   ],
+   "posted": "2026-12-18",
+   "exp": "",
+   "remote": false,
+   "first_seen": "2026-11-29",
+   "last_seen": "2026-12-26",
+   "score": 48,
+   "new": false
+  },
+  {
+   "id": "1bb55eb34baf",
+   "title": "Sr Functional Consultant _Supply Planning - CP(D312)",
+   "company": "algoleap",
+   "location": "Bangalore North Rural, Karnataka, India",
+   "url": "https://www.linkedin.com/jobs/view/4450172442",
+   "source": "linkedin",
+   "sources": [
+    "linkedin"
+   ],
+   "posted": "2026-12-18",
+   "exp": "",
+   "remote": false,
+   "first_seen": "2026-11-28",
+   "last_seen": "2026-12-26",
+   "score": 48,
+   "new": false
+  },
+  {
+   "id": "4c89f941250b",
+   "title": "Supply Chain Business Analyst Remote Job :: Local to Bengaluru Required",
+   "company": "KPG99 INC",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://www.linkedin.com/jobs/view/4504129460",
+   "source": "linkedin",
+   "sources": [
+    "linkedin"
+   ],
+   "posted": "2026-12-18",
+   "exp": "",
+   "remote": true,
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-26",
    "score": 48,
    "new": false
   },
@@ -4904,7 +4795,7 @@
    "exp": "3+ yrs",
    "remote": false,
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "score": 45,
    "new": false
   },
@@ -4927,43 +4818,6 @@
    "new": false
   },
   {
-   "id": "a73eea4ccf72",
-   "title": "Retail Planner",
-   "company": "Feydor®",
-   "location": "Bengaluru, Karnataka, India",
-   "url": "https://www.linkedin.com/jobs/view/4502525277",
-   "source": "linkedin",
-   "sources": [
-    "linkedin"
-   ],
-   "posted": "2026-12-18",
-   "exp": "",
-   "remote": false,
-   "first_seen": "2026-12-19",
-   "last_seen": "2026-12-19",
-   "score": 45,
-   "new": false
-  },
-  {
-   "id": "b93e67624aab",
-   "title": "Supply Chain Planning Expert Professional",
-   "company": "Hitachi Energy",
-   "location": "Bengaluru, Karnataka, India",
-   "url": "https://www.linkedin.com/jobs/view/4470981131",
-   "source": "linkedin",
-   "sources": [
-    "linkedin",
-    "naukri"
-   ],
-   "posted": "2026-12-18",
-   "exp": "",
-   "remote": false,
-   "first_seen": "2026-11-29",
-   "last_seen": "2026-12-21",
-   "score": 45,
-   "new": false
-  },
-  {
    "id": "b18b36ada4fe",
    "title": "Planning Professional I",
    "company": "Novo Nordisk",
@@ -4977,7 +4831,7 @@
    "exp": "",
    "remote": false,
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "score": 45,
    "new": false
   },
@@ -4995,7 +4849,7 @@
    "exp": "",
    "remote": false,
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "score": 45,
    "new": false
   },
@@ -5018,25 +4872,6 @@
    "new": false
   },
   {
-   "id": "9f21460ebb1a",
-   "title": "Demand Planner - Night Shift",
-   "company": "SolarEdge Technologies",
-   "location": "Bengaluru, Karnataka, India",
-   "url": "https://www.linkedin.com/jobs/view/4504598449",
-   "source": "linkedin",
-   "sources": [
-    "linkedin",
-    "indeed"
-   ],
-   "posted": "2026-12-21",
-   "exp": "",
-   "remote": false,
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-25",
-   "score": 45,
-   "new": false
-  },
-  {
    "id": "2292170dea08",
    "title": "Supply Planner",
    "company": "Pierian Services",
@@ -5055,20 +4890,92 @@
    "new": false
   },
   {
-   "id": "738b33faba75",
-   "title": "Senior Supply Chain Planning/Procurement Functional Consultant",
-   "company": "Version 1",
+   "id": "03d56cc24736",
+   "title": "AM/TL - SCM Merchandizing (MDM &Production Planning)",
+   "company": "Golden Opportunities",
+   "location": "Bengaluru, Gurugram, India",
+   "url": "https://www.naukri.com/job-listings-am-tl-scm-merchandizing-mdm-production-planning-golden-opportunities-pvt-ltd-gurugram-bengaluru-5-to-10-years-221226925352",
+   "source": "naukri",
+   "sources": [
+    "naukri"
+   ],
+   "posted": "2026-12-22",
+   "exp": "5-10 yrs",
+   "remote": false,
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "score": 45,
+   "new": false
+  },
+  {
+   "id": "bfc27ab3b272",
+   "title": "Content Planner : Mumbai : Max 8 LPA : Apply Now",
+   "company": "Outpace Consulting Services",
+   "location": "Bengaluru, Mumbai (All Areas), India",
+   "url": "https://www.naukri.com/job-listings-content-planner-mumbai-max-8-lpa-apply-now-outpace-consulting-services-bengaluru-mumbai-all-areas-1-to-5-years-210426011215",
+   "source": "naukri",
+   "sources": [
+    "naukri"
+   ],
+   "posted": "2026-12-22",
+   "exp": "1-5 yrs",
+   "remote": false,
+   "first_seen": "2026-12-22",
+   "last_seen": "2026-12-22",
+   "score": 45,
+   "new": false
+  },
+  {
+   "id": "1099cf27f9d4",
+   "title": "F&A : Financial Planning & Analysis : Max 20 LPA : Apply Now",
+   "company": "Outpace Consulting Services",
+   "location": "Bengaluru, Noida, Chennai, India",
+   "url": "https://www.naukri.com/job-listings-f-a-financial-planning-analysis-max-20-lpa-apply-now-outpace-consulting-services-noida-chennai-bengaluru-5-to-10-years-081226052300",
+   "source": "naukri",
+   "sources": [
+    "naukri"
+   ],
+   "posted": "2026-12-22",
+   "exp": "5-10 yrs",
+   "remote": false,
+   "first_seen": "2026-12-22",
+   "last_seen": "2026-12-22",
+   "score": 45,
+   "new": false
+  },
+  {
+   "id": "8500c817e595",
+   "title": "Financial Planning and Consolidation",
+   "company": "Planafin Technologies",
+   "location": "Bengaluru, India",
+   "url": "https://www.naukri.com/job-listings-financial-planning-and-consolidation-planafin-technologies-bengaluru-5-to-15-years-221226034223",
+   "source": "naukri",
+   "sources": [
+    "naukri"
+   ],
+   "posted": "2026-12-22",
+   "exp": "5-15 yrs",
+   "remote": false,
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "score": 45,
+   "new": false
+  },
+  {
+   "id": "da5209ffa92e",
+   "title": "Analyst Supply Chain Analytics & Reporting",
+   "company": "Elanco",
    "location": "KA, India",
-   "url": "https://in.indeed.com/viewjob?jk=27f29d0d60a44bd6",
+   "url": "https://in.indeed.com/viewjob?jk=5163aeda59ac5316",
    "source": "indeed",
    "sources": [
     "indeed"
    ],
-   "posted": "2026-12-22",
-   "exp": "5+ yrs",
+   "posted": "2026-12-23",
+   "exp": "4-5 yrs",
    "remote": false,
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-25",
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-26",
    "score": 43,
    "new": false
   },
@@ -5086,7 +4993,7 @@
    "exp": "3+ yrs",
    "remote": false,
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "score": 43,
    "new": false
   },
@@ -5127,57 +5034,21 @@
    "new": false
   },
   {
-   "id": "6d9688c23025",
-   "title": "Engineer II Supply Chain Technology",
-   "company": "Levi Strauss",
+   "id": "27c56e54fe99",
+   "title": "Service Delivery Leader - Supply Chain Management 3",
+   "company": "Genpact",
    "location": "KA, India",
-   "url": "https://in.indeed.com/viewjob?jk=1487da404bd47516",
+   "url": "https://in.indeed.com/viewjob?jk=feb33e0b508ac726",
    "source": "indeed",
    "sources": [
     "indeed"
    ],
-   "posted": "2026-12-18",
-   "exp": "5+ yrs",
-   "remote": false,
-   "first_seen": "2026-12-04",
-   "last_seen": "2026-12-21",
-   "score": 42,
-   "new": false
-  },
-  {
-   "id": "ce023fd01c2f",
-   "title": "Resource Planning Executive",
-   "company": "Teleradiology Solutions",
-   "location": "Bengaluru, Karnataka, India",
-   "url": "https://www.linkedin.com/jobs/view/4494977641",
-   "source": "linkedin",
-   "sources": [
-    "linkedin"
-   ],
-   "posted": "2026-11-25",
+   "posted": "2026-12-24",
    "exp": "",
    "remote": false,
-   "first_seen": "2026-11-26",
-   "last_seen": "2026-12-09",
-   "score": 40,
-   "new": false
-  },
-  {
-   "id": "fb2cda03377d",
-   "title": "Workforce Planner",
-   "company": "Arcadis",
-   "location": "Bengaluru, Karnataka, India",
-   "url": "https://www.linkedin.com/jobs/view/4475613796",
-   "source": "linkedin",
-   "sources": [
-    "linkedin"
-   ],
-   "posted": "2026-11-25",
-   "exp": "",
-   "remote": false,
-   "first_seen": "2026-11-26",
-   "last_seen": "2026-12-04",
-   "score": 40,
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-26",
+   "score": 43,
    "new": false
   },
   {
@@ -5213,24 +5084,6 @@
    "remote": false,
    "first_seen": "2026-12-02",
    "last_seen": "2026-12-14",
-   "score": 40,
-   "new": false
-  },
-  {
-   "id": "799b338ea257",
-   "title": "Hiring | RTA  | Capacity Planning, Forecasting & Scheduling",
-   "company": "Axis Services",
-   "location": "Bengaluru, India",
-   "url": "https://www.naukri.com/job-listings-hiring-rta-capacity-planning-forecasting-scheduling-axis-services-bengaluru-3-to-5-years-011226029124",
-   "source": "naukri",
-   "sources": [
-    "naukri"
-   ],
-   "posted": "2026-12-01",
-   "exp": "3-5 yrs",
-   "remote": false,
-   "first_seen": "2026-12-02",
-   "last_seen": "2026-12-04",
    "score": 40,
    "new": false
   },
@@ -5303,24 +5156,6 @@
    "remote": false,
    "first_seen": "2026-11-21",
    "last_seen": "2026-12-09",
-   "score": 40,
-   "new": false
-  },
-  {
-   "id": "4a5ba47d8ce7",
-   "title": "Production Planning Expert",
-   "company": "Merck Life Science",
-   "location": "Bengaluru, Karnataka, India",
-   "url": "https://www.linkedin.com/jobs/view/4445948437",
-   "source": "linkedin",
-   "sources": [
-    "linkedin"
-   ],
-   "posted": "2026-12-03",
-   "exp": "",
-   "remote": false,
-   "first_seen": "2026-11-21",
-   "last_seen": "2026-12-16",
    "score": 40,
    "new": false
   },
@@ -5878,7 +5713,7 @@
    "exp": "",
    "remote": false,
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "score": 40,
    "new": false
   },
@@ -5932,7 +5767,7 @@
    "exp": "",
    "remote": false,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "score": 40,
    "new": false
   },
@@ -5969,7 +5804,7 @@
    "exp": "",
    "remote": false,
    "first_seen": "2026-11-27",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "score": 40,
    "new": false
   },
@@ -6010,57 +5845,40 @@
    "new": false
   },
   {
-   "id": "4835dcedd489",
-   "title": "Project/Program Manager(Supply Chain Planning)",
-   "company": "Ntech IT Solutions Private Limited",
-   "location": "KA, India",
-   "url": "https://in.indeed.com/viewjob?jk=1093fb50284912a2",
-   "source": "indeed",
+   "id": "a73eea4ccf72",
+   "title": "Retail Planner",
+   "company": "Feydor®",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://www.linkedin.com/jobs/view/4502525277",
+   "source": "linkedin",
    "sources": [
-    "indeed"
-   ],
-   "posted": "2026-12-17",
-   "exp": "5-9 yrs",
-   "remote": true,
-   "first_seen": "2026-12-17",
-   "last_seen": "2026-12-25",
-   "score": 40,
-   "new": false
-  },
-  {
-   "id": "87608579ed86",
-   "title": "Associate, Supplier Inventory Management",
-   "company": "Wayfair",
-   "location": "KA, India",
-   "url": "https://in.indeed.com/viewjob?jk=5732a92efb7565d9",
-   "source": "indeed",
-   "sources": [
-    "indeed"
-   ],
-   "posted": "2026-12-18",
-   "exp": "1-2 yrs",
-   "remote": false,
-   "first_seen": "2026-12-19",
-   "last_seen": "2026-12-25",
-   "score": 38,
-   "new": false
-  },
-  {
-   "id": "22342213d5ae",
-   "title": "Project Manager, Planning Solutions",
-   "company": "Mobility Global",
-   "location": "KA, India",
-   "url": "https://in.indeed.com/viewjob?jk=9f4a2d296b11478b",
-   "source": "indeed",
-   "sources": [
-    "indeed"
+    "linkedin"
    ],
    "posted": "2026-12-18",
    "exp": "",
    "remote": false,
-   "first_seen": "2026-12-21",
-   "last_seen": "2026-12-25",
-   "score": 38,
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19",
+   "score": 40,
+   "new": false
+  },
+  {
+   "id": "b93e67624aab",
+   "title": "Supply Chain Planning Expert Professional",
+   "company": "Hitachi Energy",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://www.linkedin.com/jobs/view/4470981131",
+   "source": "linkedin",
+   "sources": [
+    "linkedin",
+    "naukri"
+   ],
+   "posted": "2026-12-18",
+   "exp": "",
+   "remote": false,
+   "first_seen": "2026-11-29",
+   "last_seen": "2026-12-21",
+   "score": 40,
    "new": false
   },
   {
@@ -6077,7 +5895,7 @@
    "exp": "",
    "remote": false,
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "score": 38,
    "new": false
   },
@@ -6095,7 +5913,25 @@
    "exp": "4-6 yrs",
    "remote": false,
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
+   "score": 38,
+   "new": false
+  },
+  {
+   "id": "738b33faba75",
+   "title": "Senior Supply Chain Planning/Procurement Functional Consultant",
+   "company": "Version 1",
+   "location": "KA, India",
+   "url": "https://in.indeed.com/viewjob?jk=27f29d0d60a44bd6",
+   "source": "indeed",
+   "sources": [
+    "indeed"
+   ],
+   "posted": "2026-12-22",
+   "exp": "5+ yrs",
+   "remote": false,
+   "first_seen": "2026-12-22",
+   "last_seen": "2026-12-26",
    "score": 38,
    "new": false
   },
@@ -6136,75 +5972,21 @@
    "new": false
   },
   {
-   "id": "9560b01df518",
-   "title": "Inventory Assistant",
-   "company": "Steel Force Building Materials Trading",
+   "id": "6d9688c23025",
+   "title": "Engineer II Supply Chain Technology",
+   "company": "Levi Strauss",
    "location": "KA, India",
-   "url": "https://in.indeed.com/viewjob?jk=31c7ede33272cc74",
+   "url": "https://in.indeed.com/viewjob?jk=1487da404bd47516",
    "source": "indeed",
    "sources": [
     "indeed"
    ],
-   "posted": "2026-12-22",
-   "exp": "1-2 yrs",
+   "posted": "2026-12-18",
+   "exp": "5+ yrs",
    "remote": false,
-   "first_seen": "2026-12-06",
-   "last_seen": "2026-12-25",
-   "score": 35,
-   "new": false
-  },
-  {
-   "id": "b8f267c259e2",
-   "title": "Supply Planner",
-   "company": "HP",
-   "location": "KA, India",
-   "url": "https://in.indeed.com/viewjob?jk=897f9a20f900f8ed",
-   "source": "indeed",
-   "sources": [
-    "indeed"
-   ],
-   "posted": "2026-12-22",
-   "exp": "4-7 yrs",
-   "remote": false,
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-25",
-   "score": 35,
-   "new": false
-  },
-  {
-   "id": "8c92e204ed6b",
-   "title": "Blue Yonder TMS functional consultant",
-   "company": "UST",
-   "location": "KA, India",
-   "url": "https://in.indeed.com/viewjob?jk=1da61547390f5f32",
-   "source": "indeed",
-   "sources": [
-    "indeed"
-   ],
-   "posted": "2026-11-20",
-   "exp": "",
-   "remote": false,
-   "first_seen": "2026-11-21",
-   "last_seen": "2026-12-04",
-   "score": 33,
-   "new": false
-  },
-  {
-   "id": "0aaba652011a",
-   "title": "Supply Chain Consultant",
-   "company": "NES Fircroft",
-   "location": "KA, India",
-   "url": "https://in.indeed.com/viewjob?jk=271f39a7668a0f52",
-   "source": "indeed",
-   "sources": [
-    "indeed"
-   ],
-   "posted": "2026-11-20",
-   "exp": "",
-   "remote": false,
-   "first_seen": "2026-11-23",
-   "last_seen": "2026-12-04",
-   "score": 33,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-21",
+   "score": 37,
    "new": false
   },
   {
@@ -6515,24 +6297,6 @@
    "new": false
   },
   {
-   "id": "afd14c668d95",
-   "title": "E-commerce Inventory Manager",
-   "company": "Madhan Mohan Textiles Pvt Ltd",
-   "location": "KA, India",
-   "url": "https://in.indeed.com/viewjob?jk=b8f6e619c3f84bc6",
-   "source": "indeed",
-   "sources": [
-    "indeed"
-   ],
-   "posted": "2026-12-03",
-   "exp": "4+ yrs",
-   "remote": false,
-   "first_seen": "2026-12-04",
-   "last_seen": "2026-12-04",
-   "score": 33,
-   "new": false
-  },
-  {
    "id": "af3ececc3ce4",
    "title": "Staff, Supply Chain Manager-Silicon",
    "company": "d-Matrix",
@@ -6816,7 +6580,7 @@
    "exp": "5+ yrs",
    "remote": false,
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "score": 33,
    "new": false
   },
@@ -6834,7 +6598,7 @@
    "exp": "",
    "remote": false,
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "score": 33,
    "new": false
   },
@@ -6852,7 +6616,7 @@
    "exp": "5-9 yrs",
    "remote": false,
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "score": 33,
    "new": false
   },
@@ -6870,7 +6634,7 @@
    "exp": "",
    "remote": false,
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "score": 33,
    "new": false
   },
@@ -6908,6 +6672,114 @@
    "first_seen": "2026-12-18",
    "last_seen": "2026-12-18",
    "score": 33,
+   "new": false
+  },
+  {
+   "id": "4835dcedd489",
+   "title": "Project/Program Manager(Supply Chain Planning)",
+   "company": "Ntech IT Solutions Private Limited",
+   "location": "KA, India",
+   "url": "https://in.indeed.com/viewjob?jk=1093fb50284912a2",
+   "source": "indeed",
+   "sources": [
+    "indeed"
+   ],
+   "posted": "2026-12-17",
+   "exp": "5-9 yrs",
+   "remote": false,
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-26",
+   "score": 33,
+   "new": false
+  },
+  {
+   "id": "87608579ed86",
+   "title": "Associate, Supplier Inventory Management",
+   "company": "Wayfair",
+   "location": "KA, India",
+   "url": "https://in.indeed.com/viewjob?jk=5732a92efb7565d9",
+   "source": "indeed",
+   "sources": [
+    "indeed"
+   ],
+   "posted": "2026-12-18",
+   "exp": "1-2 yrs",
+   "remote": false,
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-26",
+   "score": 33,
+   "new": false
+  },
+  {
+   "id": "22342213d5ae",
+   "title": "Project Manager, Planning Solutions",
+   "company": "Mobility Global",
+   "location": "KA, India",
+   "url": "https://in.indeed.com/viewjob?jk=9f4a2d296b11478b",
+   "source": "indeed",
+   "sources": [
+    "indeed"
+   ],
+   "posted": "2026-12-18",
+   "exp": "",
+   "remote": false,
+   "first_seen": "2026-12-21",
+   "last_seen": "2026-12-26",
+   "score": 33,
+   "new": false
+  },
+  {
+   "id": "9f21460ebb1a",
+   "title": "Demand Planner - Night Shift",
+   "company": "SolarEdge Technologies",
+   "location": "KA, India",
+   "url": "https://in.indeed.com/viewjob?jk=871e78473f7565ed",
+   "source": "indeed",
+   "sources": [
+    "indeed"
+   ],
+   "posted": "2026-12-21",
+   "exp": "2-4 yrs",
+   "remote": false,
+   "first_seen": "2026-12-22",
+   "last_seen": "2026-12-26",
+   "score": 30,
+   "new": false
+  },
+  {
+   "id": "9560b01df518",
+   "title": "Inventory Assistant",
+   "company": "Steel Force Building Materials Trading",
+   "location": "KA, India",
+   "url": "https://in.indeed.com/viewjob?jk=31c7ede33272cc74",
+   "source": "indeed",
+   "sources": [
+    "indeed"
+   ],
+   "posted": "2026-12-22",
+   "exp": "1-2 yrs",
+   "remote": false,
+   "first_seen": "2026-12-06",
+   "last_seen": "2026-12-25",
+   "score": 30,
+   "new": false
+  },
+  {
+   "id": "b8f267c259e2",
+   "title": "Supply Planner",
+   "company": "HP",
+   "location": "KA, India",
+   "url": "https://in.indeed.com/viewjob?jk=897f9a20f900f8ed",
+   "source": "indeed",
+   "sources": [
+    "indeed"
+   ],
+   "posted": "2026-12-22",
+   "exp": "4-7 yrs",
+   "remote": false,
+   "first_seen": "2026-12-22",
+   "last_seen": "2026-12-26",
+   "score": 30,
    "new": false
   },
   {
@@ -7392,7 +7264,7 @@
    "exp": "",
    "remote": false,
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "score": 25,
    "new": false
   },
@@ -7428,7 +7300,7 @@
    "exp": "3-5 yrs",
    "remote": false,
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "score": 25,
    "new": false
   }
